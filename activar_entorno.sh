@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script rápido para activar el entorno virtual del proyecto
-PROJECT_DIR="/media/carlos-a-cicconi/Common1/Repositorios-Ing.Carlos-Cicconi/Trabajo_Final_MCD"
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
 source "$PROJECT_DIR/venv_tesis/bin/activate"
 cd "$PROJECT_DIR"
 echo "✅ Entorno activado. Estás en: $(pwd)"
