@@ -63,7 +63,7 @@ Importante: estos tres filtros (antigüedad, duplicado, link activo) solo se apl
 
 `cv_keyword_extractor.py` lee un CV en PDF y produce el `keywords.json` que consume `run_scraping.py --cv`: extrae palabras clave de búsqueda (matching contra vocabulario curado, o vía `--llm` llamando a la API de Claude) y la ubicación del candidato (regex + diccionario de provincias/ciudades de Argentina) para sesgar/filtrar las búsquedas.
 
-Nota: varios scripts (ej. `run_scraping.py`) hardcodean `BASE_DIR` como la ruta absoluta de este repo en lugar de derivarla de `__file__` — tenerlo en cuenta si el repo se mueve o clona en otro lugar.
+Nota: los scrapers y `run_scraping.py` derivan `BASE_DIR` de `Path(__file__).resolve().parents[2]`, y `activar_entorno.sh` / `setup_entorno.sh` calculan `PROJECT_DIR` desde su propia ubicación, así que el repo se puede mover o clonar en cualquier ruta. Los notebooks calculan su `ROOT` por su cuenta (las rutas absolutas que aparecen en sus salidas guardadas son solo resultados de ejecuciones previas).
 
 ### 2. Preprocesamiento, modelado, matching (`src/preprocessing/`, `src/models/`, `src/matching/`, tareas T4–T6)
 
