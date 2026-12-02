@@ -62,7 +62,7 @@ from typing import Optional
 # CONFIGURACIÓN
 # =============================================================================
 
-BASE_DIR        = Path("/media/carlos-a-cicconi/Common1/Repositorios-Ing.Carlos-Cicconi/Trabajo_Final_MCD")
+BASE_DIR        = Path(__file__).resolve().parents[2]
 DATA_RAW_DIR    = BASE_DIR / "data" / "raw"
 CONSOLIDADO_DIR = DATA_RAW_DIR / "consolidado"
 SCRAPERS_DIR    = BASE_DIR / "src" / "scraping"

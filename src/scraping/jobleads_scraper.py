@@ -52,7 +52,7 @@ try:
 except ImportError:
     PLAYWRIGHT_OK = False
 
-BASE_DIR     = Path("/media/carlos-a-cicconi/Common1/Repositorios-Ing.Carlos-Cicconi/Trabajo_Final_MCD")
+BASE_DIR     = Path(__file__).resolve().parents[2]
 DATA_RAW_DIR = BASE_DIR / "data" / "raw"
 LOGS_DIR     = BASE_DIR / "logs"
 DIAG_DIR     = DATA_RAW_DIR / "diagnostico"
