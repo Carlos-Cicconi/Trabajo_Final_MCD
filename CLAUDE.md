@@ -9,6 +9,8 @@ Esta rama se usa para **buscar empleo en forma activa**, scrapeando con mayor fr
 - **No mergear `operativa` en `main`** (ni abrir un PR hacia `main`): las corridas frecuentes cambian datos y resultados, y podrían pisar los que usa la tesis.
 - Las correcciones de código que también sirvan a la tesis van en un commit aparte, sin datos ni salidas, para poder llevarlas a `main` con `git cherry-pick <hash>`.
 - El consolidado es acumulativo y los filtros normales solo revisan ofertas nuevas: correr periódicamente `python src/scraping/run_scraping.py --purgar-consolidado` para eliminar las vencidas o con links caídos.
+- **Fuentes desactivadas solo en esta rama** (en `main` siguen activas, para no alterar la comparabilidad de la tesis): `jobrapido_scraper.py` (solo entrega links patrocinados de sesión que vencen en pocos días, y el verificador no puede validarlos: ver el comentario en `SCRAPERS_REGISTRO`) y `freelancer_ar_scraper.py` (el sitio pasó a ser un blog y su API ya no expone ofertas). Quedan 8 fuentes activas. Los datos viejos de ambas siguen en el consolidado hasta que se corra `--purgar-consolidado`, que eliminará las ya vencidas.
+- `run_scraping.py` marca con ⚠️ (y guarda `advertencia` en el reporte `run_*.json`) a las fuentes que terminan sin error pero con 0 ofertas, para detectar fuentes rotas.
 - Esta sección es propia de cada rama: no copiarla a `main`.
 
 ## Descripción general del proyecto

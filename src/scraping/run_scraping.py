@@ -204,7 +204,20 @@ SCRAPERS_REGISTRO = [
     # client-side contra un endpoint no identificado. No reactivar en el
     # orquestador hasta encontrar y adaptar el scraper a ese endpoint real.
     # ("jobomas_scraper",    "JobomasScraper",      "jobomas",      "db_jobomas.db",      "keyword_label"),
-    ("jobrapido_scraper",    "JobrapidoScraper",    "jobrapido",    "db_jobrapido.db",    "keyword_label"),
+    # jobrapido_scraper: DESACTIVADO — (diciembre 2026) el listado solo trae
+    # links patrocinados de seguimiento (open.app.jobrapido.com/...&uuid=...)
+    # atados a la sesión. Con un navegador real el link recién obtenido
+    # redirige al sitio del anunciante, pero a los pocos días (probado con
+    # muestras de 6 días, 7 semanas y 3 meses: 0 de 12 vivas, incluso en
+    # un navegador) devuelve "Oferta no disponible"; con requests (el
+    # verificador y el scraper) la devolvió incluso de inmediato, porque no
+    # pasa su detección de bots. Resultado: las ofertas guardadas no sirven
+    # para postularse. El 26/11/2026 el verificador descartó el 100 %
+    # (1.473) por esto, y las muestras de las 1.388 ya consolidadas también
+    # están vencidas. Reactivar solo si el scraper resuelve el link final del
+    # anunciante en el momento del scraping (requiere navegador) y guarda
+    # esa URL estable en lugar del link de seguimiento.
+    # ("jobrapido_scraper",  "JobrapidoScraper",    "jobrapido",    "db_jobrapido.db",    "keyword_label"),
     # jobleads_scraper: DESACTIVADO — el endpoint SSR que usa
     # (/ar/jobs?q={keyword}&country=AR) ignora el parámetro "q": se probó
     # con keywords muy distintas ("data-scientist" vs "gastronomia") y
@@ -221,8 +234,17 @@ SCRAPERS_REGISTRO = [
     # un endpoint no identificado. Reactivar solo si se encuentra y adapta
     # el scraper a ese endpoint real.
     # ("buscojobs_scraper",  "BuscojobsScraper",    "buscojobs",    "db_buscojobs.db",    "keyword_label"),
-    ("freelancer_ar_scraper","FreelancerArScraper", "freelancer_ar","db_freelancer_ar.db","keyword_label"),
-    ("randstad_scraper",     "RandstadScraper",     "randstad",     "db_randstad.db",     "keyword_label"),
+    # freelancer_ar_scraper: DESACTIVADO — (diciembre 2026) el sitio dejó de
+    # ser una bolsa de empleo: ahora es un blog de WordPress. La API REST ya
+    # no expone el tipo de contenido "job-listings" (GET /wp-json/wp/v2/
+    # job-listings → 404 "rest_no_route"; /wp-json/wp/v2/types solo lista
+    # post/page/media y tipos de Jetpack) y no existen páginas de ofertas.
+    # La última corrida válida (10/09/2026) trajo 323 avisos, todos con
+    # fecha de publicación entre 2021 y 2024, descartados por antigüedad.
+    # El scraper marcaba "exito" con 0 ofertas aunque todas las requests
+    # fallaban; ver la advertencia de "0 ofertas" en ejecutar_scraper().
+    # ("freelancer_ar_scraper","FreelancerArScraper", "freelancer_ar","db_freelancer_ar.db","keyword_label"),
+    ("randstad_scraper",    "RandstadScraper",     "randstad",     "db_randstad.db",     "keyword_label"),
     ("adecco_scraper",       "AdeccoScraper",       "adecco",       "db_adecco.db",       "keyword_label"),
 ]
 
@@ -1006,7 +1028,13 @@ def ejecutar_scraper(modulo_nombre: str, clase_nombre: str,
 
         resultado["exito"]   = True
         resultado["ofertas"] = total
-        logger.info(f"  ✅ {fuente}: {total:,} ofertas recopiladas")
+        if not total:
+            # El scraper no lanzó excepción pero no trajo nada: suele ser una
+            # fuente rota (API caída, sitio rediseñado, bloqueo), no "sin avisos".
+            resultado["advertencia"] = "0 ofertas recopiladas: revisar si la fuente cambió o está bloqueando"
+            logger.warning(f"  ⚠️  {fuente}: 0 ofertas recopiladas — posible fuente rota")
+        else:
+            logger.info(f"  ✅ {fuente}: {total:,} ofertas recopiladas")
 
     except Exception as e:
         resultado["error"] = str(e)
@@ -1206,12 +1234,13 @@ Ejemplos:
     if resultados_scrapers:
         logger.info(f"\n  Resultado por scraper:")
         for r in resultados_scrapers:
-            estado = "✅" if r["exito"] else "❌"
+            estado = "❌" if not r["exito"] else ("⚠️ " if r.get("advertencia") else "✅")
             origen = "📄CV" if r.get("queries_origen") == "cv" else "🔧mod"
             logger.info(f"    {estado} {r['fuente']:15} | {origen} | "
                         f"ofertas={r['ofertas']:,} | "
                         f"tiempo={r['duracion_s']}s"
-                        + (f" | error={r['error'][:60]}" if r["error"] else ""))
+                        + (f" | error={r['error'][:60]}" if r["error"] else "")
+                        + (f" | {r['advertencia']}" if r.get("advertencia") else ""))
 
     logger.info(f"\n  Por fuente (consolidación):")
     for fuente, s in stats["fuentes"].items():
