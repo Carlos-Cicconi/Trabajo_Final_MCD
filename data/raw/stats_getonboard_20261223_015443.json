@@ -1,0 +1,95 @@
+{
+  "fuente": "getonboard",
+  "fecha": "2026-12-23T01:54:43.007130",
+  "total_ofertas": 42,
+  "detalle_por_keyword": [
+    {
+      "keyword": "Data Scientist",
+      "ofertas": 9
+    },
+    {
+      "keyword": "BI / Analytics",
+      "ofertas": 3
+    },
+    {
+      "keyword": "Python Developer",
+      "ofertas": 11
+    },
+    {
+      "keyword": "Control de Gestión",
+      "ofertas": 14
+    },
+    {
+      "keyword": "Gerente de Operaciones",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Compras / Procurement",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Ingeniero Industrial",
+      "ofertas": 5
+    },
+    {
+      "keyword": "Finanzas / CAPEX",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Excel / VBA",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Supply Chain",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Continuous Improvement",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Data Scientist (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "BI / Analytics (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Python Developer (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Control de Gestión (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Gerente de Operaciones (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Compras / Procurement (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Ingeniero Industrial (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Finanzas / CAPEX (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Excel / VBA (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Supply Chain (Remoto)",
+      "ofertas": 0
+    },
+    {
+      "keyword": "Continuous Improvement (Remoto)",
+      "ofertas": 0
+    }
+  ]
+}

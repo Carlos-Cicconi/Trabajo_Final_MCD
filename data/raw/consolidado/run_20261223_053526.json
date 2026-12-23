@@ -1,0 +1,136 @@
+{
+  "fecha_ejecucion": "2026-12-23T05:33:17.428332",
+  "max_dias": 90,
+  "verificacion_links": true,
+  "limite_temporal": "2026-09-24",
+  "duracion_segundos": 29942,
+  "total_acumulado_db": 1846,
+  "nuevas_incorporadas": 1846,
+  "descartadas_fecha": 75,
+  "descartadas_dup": 0,
+  "descartadas_link": 0,
+  "scrapers_ejecutados": [
+    {
+      "fuente": "linkedin",
+      "exito": true,
+      "ofertas": 676,
+      "error": null,
+      "duracion_s": 15554,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "computrabajo",
+      "exito": true,
+      "ofertas": 162,
+      "error": null,
+      "duracion_s": 933,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "getonboard",
+      "exito": true,
+      "ofertas": 42,
+      "error": null,
+      "duracion_s": 210,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "bumeran",
+      "exito": true,
+      "ofertas": 197,
+      "error": null,
+      "duracion_s": 4493,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "zonajobs",
+      "exito": true,
+      "ofertas": 197,
+      "error": null,
+      "duracion_s": 4530,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "kitempleo",
+      "exito": true,
+      "ofertas": 550,
+      "error": null,
+      "duracion_s": 3610,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "randstad",
+      "exito": true,
+      "ofertas": 94,
+      "error": null,
+      "duracion_s": 441,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "adecco",
+      "exito": true,
+      "ofertas": 3,
+      "error": null,
+      "duracion_s": 37,
+      "queries_origen": "cv"
+    }
+  ],
+  "consolidacion_fuentes": {
+    "linkedin": {
+      "leidas": 676,
+      "descartadas_fecha": 57,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 619
+    },
+    "computrabajo": {
+      "leidas": 162,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 162
+    },
+    "getonboard": {
+      "leidas": 42,
+      "descartadas_fecha": 15,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 27
+    },
+    "bumeran": {
+      "leidas": 197,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 197
+    },
+    "zonajobs": {
+      "leidas": 197,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 197
+    },
+    "kitempleo": {
+      "leidas": 550,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 550
+    },
+    "randstad": {
+      "leidas": 94,
+      "descartadas_fecha": 3,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 91
+    },
+    "adecco": {
+      "leidas": 3,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 3
+    }
+  }
+}
