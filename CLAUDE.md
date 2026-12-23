@@ -26,6 +26,20 @@ No hay comandos de lint/test/build configurados — este es un pipeline de inves
 
 `.gitignore` excluye `venv_tesis/` y `data/modelos/` (el modelo SBERT descargado) junto con extensiones binarias comunes (`*.so`, `*.bin`, `*.pt`, `*.safetensors`) — estos no deben volver a commitearse, se regeneran con `setup_entorno.sh`.
 
+### Docker
+
+Alternativa al venv: la imagen (`Dockerfile`) tiene solo el entorno (Python 3.12, dependencias, Chromium y modelos); `compose.yaml` monta la carpeta del repositorio en `/app`, así que el código y los datos quedan en el host.
+
+```bash
+docker compose build                                             # tras cambiar requirements.txt o Dockerfile
+docker compose up dashboard                                      # http://localhost:8501
+docker compose run --rm scraper                                  # scraping completo
+docker compose up notebooks                                      # JupyterLab (puerto 8888)
+docker compose run --rm notebooks bash docker/correr_notebooks.sh  # ejecuta T3–T9
+```
+
+Ambas ramas usan la misma imagen (`trabajo-final-mcd:latest`). Antes de reconstruirla con dependencias distintas, etiquetar la que se usó para resultados de la tesis (`docker tag trabajo-final-mcd:latest trabajo-final-mcd:tesis`).
+
 ## Arquitectura
 
 ### 1. Scraping (`src/scraping/`, tarea T2)
