@@ -1,0 +1,38 @@
+# Uso:
+#   docker compose build
+#   docker compose up dashboard                      → http://localhost:8501
+#   docker compose run --rm scraper                  (scraping completo)
+#   docker compose run --rm scraper python src/scraping/run_scraping.py --solo linkedin
+#   docker compose up notebooks                      → JupyterLab en el puerto 8888
+#   docker compose run --rm notebooks bash docker/correr_notebooks.sh
+x-base: &base
+  image: trabajo-final-mcd:latest
+  build: .
+  init: true
+  volumes:
+    - .:/app
+  environment:
+    # Solo para cv_keyword_extractor.py --llm; se toma del host si está definida
+    - ANTHROPIC_API_KEY
+
+services:
+  dashboard:
+    <<: *base
+    command: >
+      streamlit run dashboard/app.py --server.address 0.0.0.0
+      --server.headless true --browser.gatherUsageStats false
+    ports:
+      - "127.0.0.1:${DASHBOARD_PORT:-8501}:8501"
+
+  scraper:
+    <<: *base
+    command: python src/scraping/run_scraping.py
+    shm_size: 1gb   # Chromium necesita más que los 64 MB por defecto
+    profiles: [tareas]
+
+  notebooks:
+    <<: *base
+    command: jupyter lab --ip=0.0.0.0 --no-browser
+    ports:
+      - "127.0.0.1:${JUPYTER_PORT:-8888}:8888"
+    profiles: [tareas]
