@@ -268,9 +268,9 @@ class ComputrabajoScraper:
                 empresa = empresa_tag.get_text(strip=True) if empresa_tag else "N/A"
 
                 # --- Ubicación ---
-                ubicacion_tag = card.find("span", class_=lambda c: c and "location" in (c or "").lower())
-                if not ubicacion_tag:
-                    ubicacion_tag = card.find("li", class_=lambda c: c and "location" in (c or "").lower())
+                # <p class="fs16 fc_base mt5"><span>Ciudad, Provincia</span></p>
+                # (el párrafo de la empresa comparte clases, pero además es dFlex)
+                ubicacion_tag = card.select_one("p.fs16.fc_base.mt5:not(.dFlex) span")
                 ubicacion = ubicacion_tag.get_text(strip=True) if ubicacion_tag else "Argentina"
 
                 # --- Fecha de publicación ---

@@ -31,6 +31,7 @@ from dataclasses import dataclass, asdict, field
 from typing import Optional
 from pathlib import Path
 from _keywords_loader import cargar_search_queries
+from _ubicacion_ldjson import ubicacion_ldjson
 from fake_useragent import UserAgent
 
 BASE_DIR     = Path(__file__).resolve().parents[2]
@@ -179,6 +180,9 @@ class KitempleoScraper:
         r = self._get(oferta.url)
         if not r: return oferta
         soup = BeautifulSoup(r.text, "lxml")
+        # El listado no trae la ubicación; la página de la oferta sí
+        if oferta.ubicacion in ("", "Argentina"):
+            oferta.ubicacion = ubicacion_ldjson(soup) or oferta.ubicacion
         div = soup.find(id="job_description")
         if div:
             t = limpiar(div.get_text(separator=" "))
