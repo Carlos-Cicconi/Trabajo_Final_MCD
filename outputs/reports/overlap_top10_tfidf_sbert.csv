@@ -1,12 +1,12 @@
 keyword,n_ofertas,interseccion,overlap_pct,jaccard
-Continuous Improvement,43,7,70.0,0.5385
-Ingeniero Industrial,67,7,70.0,0.5385
-BI / Analytics,79,6,60.0,0.4286
-Gerente de Operaciones,66,5,50.0,0.3333
-Supply Chain,73,5,50.0,0.3333
-Python Developer,101,5,50.0,0.3333
-Finanzas / CAPEX,125,2,20.0,0.1111
-Data Scientist,70,2,20.0,0.1111
-Excel / VBA,130,1,10.0,0.0526
-Compras / Procurement,163,0,0.0,0.0
-Control de Gestión,110,0,0.0,0.0
+BI / Analytics,93,7,70.0,0.5385
+Continuous Improvement,53,7,70.0,0.5385
+Ingeniero Industrial,72,6,60.0,0.4286
+Gerente de Operaciones,73,5,50.0,0.3333
+Supply Chain,81,5,50.0,0.3333
+Python Developer,119,5,50.0,0.3333
+Finanzas / CAPEX,132,2,20.0,0.1111
+Data Scientist,76,2,20.0,0.1111
+Excel / VBA,148,1,10.0,0.0526
+Compras / Procurement,172,0,0.0,0.0
+Control de Gestión,118,0,0.0,0.0

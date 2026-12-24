@@ -1,0 +1,11 @@
+{
+  "fecha_ejecucion": "2026-12-24T06:31:14.342698",
+  "max_dias": 90,
+  "verificacion_links": true,
+  "total_previo": 2110,
+  "eliminadas_fecha": 2,
+  "eliminadas_link": 2,
+  "eliminadas_total": 4,
+  "conservadas": 2106,
+  "duracion_segundos": 146
+}

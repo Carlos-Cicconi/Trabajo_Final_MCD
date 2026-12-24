@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-12-23T20:58:35.432743",
+  "total_ofertas": 693,
+  "detalle_por_keyword": [
+    {
+      "keyword": "data-scientist",
+      "ofertas": 10
+    },
+    {
+      "keyword": "business-intelligence",
+      "ofertas": 14
+    },
+    {
+      "keyword": "python",
+      "ofertas": 34
+    },
+    {
+      "keyword": "control-de-gestion",
+      "ofertas": 8
+    },
+    {
+      "keyword": "gerente-operaciones",
+      "ofertas": 16
+    },
+    {
+      "keyword": "compras",
+      "ofertas": 8
+    },
+    {
+      "keyword": "ingeniero-industrial",
+      "ofertas": 8
+    },
+    {
+      "keyword": "finanzas",
+      "ofertas": 9
+    },
+    {
+      "keyword": "excel",
+      "ofertas": 31
+    },
+    {
+      "keyword": "supply-chain",
+      "ofertas": 6
+    },
+    {
+      "keyword": "continuous-improvement",
+      "ofertas": 10
+    },
+    {
+      "keyword": "data-scientist",
+      "ofertas": 50
+    },
+    {
+      "keyword": "business-intelligence",
+      "ofertas": 50
+    },
+    {
+      "keyword": "python",
+      "ofertas": 50
+    },
+    {
+      "keyword": "control-de-gestion",
+      "ofertas": 49
+    },
+    {
+      "keyword": "gerente-operaciones",
+      "ofertas": 50
+    },
+    {
+      "keyword": "compras",
+      "ofertas": 50
+    },
+    {
+      "keyword": "ingeniero-industrial",
+      "ofertas": 50
+    },
+    {
+      "keyword": "finanzas",
+      "ofertas": 50
+    },
+    {
+      "keyword": "excel",
+      "ofertas": 49
+    },
+    {
+      "keyword": "supply-chain",
+      "ofertas": 50
+    },
+    {
+      "keyword": "continuous-improvement",
+      "ofertas": 41
+    }
+  ]
+}

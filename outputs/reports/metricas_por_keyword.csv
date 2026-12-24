@@ -1,56 +1,56 @@
 sistema,keyword,n_ofertas,P@10,nDCG@10
-B0 — Keyword Match,BI / Analytics,79,0.1,0.1208113026994942
-B0 — Keyword Match,Compras / Procurement,163,0.8,0.8512360941594275
-B0 — Keyword Match,Continuous Improvement,43,0.1,0.46927872602275644
-B0 — Keyword Match,Control de Gestión,110,0.8,0.857980942822373
-B0 — Keyword Match,Data Scientist,70,0.0,0.0
-B0 — Keyword Match,Excel / VBA,130,0.1,0.06625422345438904
-B0 — Keyword Match,Finanzas / CAPEX,125,0.5,0.611019150498302
-B0 — Keyword Match,Gerente de Operaciones,66,0.3,0.46900009332067494
-B0 — Keyword Match,Ingeniero Industrial,67,0.0,0.0
-B0 — Keyword Match,Python Developer,101,0.1,0.3391602052736161
-B0 — Keyword Match,Supply Chain,73,0.4,0.5637884576902257
-B1 — Jaccard BoW,BI / Analytics,79,0.4,0.76075668812226
-B1 — Jaccard BoW,Compras / Procurement,163,1.0,1.0
-B1 — Jaccard BoW,Continuous Improvement,43,0.3,0.9134015924715543
-B1 — Jaccard BoW,Control de Gestión,110,1.0,1.0
-B1 — Jaccard BoW,Data Scientist,70,0.1,0.46927872602275644
-B1 — Jaccard BoW,Excel / VBA,130,0.6,0.6364741801035539
-B1 — Jaccard BoW,Finanzas / CAPEX,125,0.8,0.7975167679274939
-B1 — Jaccard BoW,Gerente de Operaciones,66,0.7,0.747935059673333
-B1 — Jaccard BoW,Ingeniero Industrial,67,0.6,0.7084409501232901
-B1 — Jaccard BoW,Python Developer,101,0.3,0.6548086577531307
-B1 — Jaccard BoW,Supply Chain,73,0.7,0.7630946912803437
-B2 — TF-IDF,BI / Analytics,79,0.4,0.8062079522181139
-B2 — TF-IDF,Compras / Procurement,163,0.9,0.9337457765456111
-B2 — TF-IDF,Continuous Improvement,43,0.3,0.9010126104210695
-B2 — TF-IDF,Control de Gestión,110,0.9,0.9363792118010483
-B2 — TF-IDF,Data Scientist,70,0.1,0.46927872602275644
-B2 — TF-IDF,Excel / VBA,130,0.5,0.5302631099446181
-B2 — TF-IDF,Finanzas / CAPEX,125,0.7,0.747935059673333
-B2 — TF-IDF,Gerente de Operaciones,66,0.7,0.7538142945344394
-B2 — TF-IDF,Ingeniero Industrial,67,0.7,0.7164850636933813
-B2 — TF-IDF,Python Developer,101,0.3,0.7227265726449519
-B2 — TF-IDF,Supply Chain,73,0.5,0.633219679627003
-B3 — SBERT puro,BI / Analytics,79,0.5,1.0
-B3 — SBERT puro,Compras / Procurement,163,1.0,1.0
-B3 — SBERT puro,Continuous Improvement,43,0.3,1.0
-B3 — SBERT puro,Control de Gestión,110,1.0,1.0
-B3 — SBERT puro,Data Scientist,70,0.3,1.0
-B3 — SBERT puro,Excel / VBA,130,1.0,1.0
-B3 — SBERT puro,Finanzas / CAPEX,125,1.0,1.0
-B3 — SBERT puro,Gerente de Operaciones,66,1.0,1.0
-B3 — SBERT puro,Ingeniero Industrial,67,1.0,1.0
-B3 — SBERT puro,Python Developer,101,0.5,1.0
-B3 — SBERT puro,Supply Chain,73,1.0,1.0
-S  — SBERT Híbrido,BI / Analytics,79,0.5,0.9668342083190152
-S  — SBERT Híbrido,Compras / Procurement,163,1.0,1.0
-S  — SBERT Híbrido,Continuous Improvement,43,0.3,1.0
-S  — SBERT Híbrido,Control de Gestión,110,1.0,1.0
-S  — SBERT Híbrido,Data Scientist,70,0.3,1.0
-S  — SBERT Híbrido,Excel / VBA,130,1.0,1.0
-S  — SBERT Híbrido,Finanzas / CAPEX,125,1.0,1.0
-S  — SBERT Híbrido,Gerente de Operaciones,66,0.8,0.8364586133797037
-S  — SBERT Híbrido,Ingeniero Industrial,67,1.0,1.0
-S  — SBERT Híbrido,Python Developer,101,0.5,0.9747429528567877
-S  — SBERT Híbrido,Supply Chain,73,1.0,1.0
+B0 — Keyword Match,BI / Analytics,93,0.0,0.0
+B0 — Keyword Match,Compras / Procurement,172,0.8,0.8512360941594275
+B0 — Keyword Match,Continuous Improvement,53,0.1,0.3391602052736161
+B0 — Keyword Match,Control de Gestión,118,0.8,0.7827392871477703
+B0 — Keyword Match,Data Scientist,76,0.0,0.0
+B0 — Keyword Match,Excel / VBA,148,0.1,0.07336392209936006
+B0 — Keyword Match,Finanzas / CAPEX,132,0.6,0.6032621820619529
+B0 — Keyword Match,Gerente de Operaciones,73,0.4,0.535254316775064
+B0 — Keyword Match,Ingeniero Industrial,72,0.0,0.0
+B0 — Keyword Match,Python Developer,119,0.1,0.3391602052736161
+B0 — Keyword Match,Supply Chain,81,0.4,0.5637884576902257
+B1 — Jaccard BoW,BI / Analytics,93,0.6,0.7860239555510737
+B1 — Jaccard BoW,Compras / Procurement,172,1.0,1.0
+B1 — Jaccard BoW,Continuous Improvement,53,0.4,0.6355827475831716
+B1 — Jaccard BoW,Control de Gestión,118,1.0,1.0
+B1 — Jaccard BoW,Data Scientist,76,0.1,0.3903800499921017
+B1 — Jaccard BoW,Excel / VBA,148,0.6,0.6216966993238303
+B1 — Jaccard BoW,Finanzas / CAPEX,132,0.8,0.7975167679274939
+B1 — Jaccard BoW,Gerente de Operaciones,73,0.9,0.88995411685096
+B1 — Jaccard BoW,Ingeniero Industrial,72,0.7,0.7859162856301584
+B1 — Jaccard BoW,Python Developer,119,0.3,0.6548086577531307
+B1 — Jaccard BoW,Supply Chain,81,0.7,0.7630946912803437
+B2 — TF-IDF,BI / Analytics,93,0.6,0.824483135089544
+B2 — TF-IDF,Compras / Procurement,172,1.0,1.0
+B2 — TF-IDF,Continuous Improvement,53,0.4,0.843537875344446
+B2 — TF-IDF,Control de Gestión,118,0.9,0.9363792118010483
+B2 — TF-IDF,Data Scientist,76,0.1,0.3903800499921017
+B2 — TF-IDF,Excel / VBA,148,0.5,0.5212960629027201
+B2 — TF-IDF,Finanzas / CAPEX,132,0.8,0.8115558478722846
+B2 — TF-IDF,Gerente de Operaciones,73,0.8,0.8389574121760603
+B2 — TF-IDF,Ingeniero Industrial,72,0.8,0.8415908474314977
+B2 — TF-IDF,Python Developer,119,0.3,0.7227265726449519
+B2 — TF-IDF,Supply Chain,81,0.5,0.633219679627003
+B3 — SBERT puro,BI / Analytics,93,0.7,1.0
+B3 — SBERT puro,Compras / Procurement,172,1.0,1.0
+B3 — SBERT puro,Continuous Improvement,53,0.5,1.0
+B3 — SBERT puro,Control de Gestión,118,1.0,1.0
+B3 — SBERT puro,Data Scientist,76,0.4,1.0
+B3 — SBERT puro,Excel / VBA,148,1.0,1.0
+B3 — SBERT puro,Finanzas / CAPEX,132,1.0,1.0
+B3 — SBERT puro,Gerente de Operaciones,73,1.0,1.0
+B3 — SBERT puro,Ingeniero Industrial,72,1.0,1.0
+B3 — SBERT puro,Python Developer,119,0.5,1.0
+B3 — SBERT puro,Supply Chain,81,1.0,1.0
+S  — SBERT Híbrido,BI / Analytics,93,0.7,0.9731203984025376
+S  — SBERT Híbrido,Compras / Procurement,172,1.0,1.0
+S  — SBERT Híbrido,Continuous Improvement,53,0.5,0.9896062251871525
+S  — SBERT Híbrido,Control de Gestión,118,1.0,1.0
+S  — SBERT Híbrido,Data Scientist,76,0.4,0.9828920819566879
+S  — SBERT Híbrido,Excel / VBA,148,1.0,1.0
+S  — SBERT Híbrido,Finanzas / CAPEX,132,1.0,1.0
+S  — SBERT Híbrido,Gerente de Operaciones,73,0.9,0.9216017310213247
+S  — SBERT Híbrido,Ingeniero Industrial,72,1.0,1.0
+S  — SBERT Híbrido,Python Developer,119,0.5,0.9747429528567877
+S  — SBERT Híbrido,Supply Chain,81,1.0,1.0

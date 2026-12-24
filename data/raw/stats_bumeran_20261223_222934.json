@@ -1,0 +1,51 @@
+{
+  "fuente": "bumeran",
+  "fecha": "2026-12-23T22:29:34.983556",
+  "total_ofertas": 195,
+  "detalle_por_keyword": [
+    {
+      "keyword": "Data Scientist",
+      "ofertas": 1
+    },
+    {
+      "keyword": "BI / Analytics",
+      "ofertas": 4
+    },
+    {
+      "keyword": "Python Developer",
+      "ofertas": 2
+    },
+    {
+      "keyword": "Control de Gestión",
+      "ofertas": 26
+    },
+    {
+      "keyword": "Gerente de Operaciones",
+      "ofertas": 8
+    },
+    {
+      "keyword": "Compras / Procurement",
+      "ofertas": 100
+    },
+    {
+      "keyword": "Ingeniero Industrial",
+      "ofertas": 10
+    },
+    {
+      "keyword": "Finanzas / CAPEX",
+      "ofertas": 37
+    },
+    {
+      "keyword": "Excel / VBA",
+      "ofertas": 1
+    },
+    {
+      "keyword": "Supply Chain",
+      "ofertas": 5
+    },
+    {
+      "keyword": "Continuous Improvement",
+      "ofertas": 1
+    }
+  ]
+}
