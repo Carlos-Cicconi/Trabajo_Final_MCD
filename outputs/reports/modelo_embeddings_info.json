@@ -4,7 +4,7 @@
   "max_chunk_chars": 800,
   "chunk_overlap": 100,
   "batch_size": 32,
-  "n_ofertas": 1137,
-  "fecha_encoding": "2026-12-24T06:39:17.713952",
+  "n_ofertas": 1314,
+  "fecha_encoding": "2026-12-24T08:40:33.797580",
   "col_texto_fuente": "texto_procesado"
 }

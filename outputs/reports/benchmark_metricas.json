@@ -1,28 +1,28 @@
 {
-  "fecha_evaluacion": "2026-12-24T06:39:46.339362",
-  "n_documentos": 1137,
-  "umbral_relevancia": 0.6266,
-  "n_relevantes": 285,
+  "fecha_evaluacion": "2026-12-24T08:41:05.038833",
+  "n_documentos": 1314,
+  "umbral_relevancia": 0.6412,
+  "n_relevantes": 329,
   "sistemas": {
     "B0 — Keyword Match": {
       "P@5": 0.8,
       "HR@5": 1.0,
-      "nDCG@5": 0.6608,
-      "P@10": 0.8,
+      "nDCG@5": 0.8539,
+      "P@10": 0.9,
       "HR@10": 1.0,
-      "nDCG@10": 0.7163,
-      "P@20": 0.5,
+      "nDCG@10": 0.9052,
+      "P@20": 0.7,
       "HR@20": 1.0,
-      "nDCG@20": 0.5403,
-      "P@50": 0.38,
+      "nDCG@20": 0.7597,
+      "P@50": 0.46,
       "HR@50": 1.0,
-      "nDCG@50": 0.4346,
-      "nDCG_g@5": 0.6608,
-      "nDCG_g@10": 0.7163,
-      "nDCG_g@20": 0.5738,
-      "nDCG_g@50": 0.5035,
-      "MRR": 0.5,
-      "Tiempo_ms": 129.6
+      "nDCG@50": 0.5466,
+      "nDCG_g@5": 0.8539,
+      "nDCG_g@10": 0.9052,
+      "nDCG_g@20": 0.7771,
+      "nDCG_g@50": 0.5784,
+      "MRR": 1.0,
+      "Tiempo_ms": 142.8
     },
     "B1 — Jaccard BoW": {
       "P@5": 1.0,
@@ -31,37 +31,37 @@
       "P@10": 1.0,
       "HR@10": 1.0,
       "nDCG@10": 1.0,
-      "P@20": 0.95,
+      "P@20": 1.0,
       "HR@20": 1.0,
-      "nDCG@20": 0.9666,
-      "P@50": 0.86,
+      "nDCG@20": 1.0,
+      "P@50": 0.94,
       "HR@50": 1.0,
-      "nDCG@50": 0.8922,
+      "nDCG@50": 0.9524,
       "nDCG_g@5": 1.0,
       "nDCG_g@10": 1.0,
-      "nDCG_g@20": 0.9833,
-      "nDCG_g@50": 0.9461,
+      "nDCG_g@20": 1.0,
+      "nDCG_g@50": 0.9762,
       "MRR": 1.0,
-      "Tiempo_ms": 273.4
+      "Tiempo_ms": 333.1
     },
     "B2 — TF-IDF": {
-      "P@5": 1.0,
+      "P@5": 0.8,
       "HR@5": 1.0,
-      "nDCG@5": 1.0,
-      "P@10": 1.0,
+      "nDCG@5": 0.6608,
+      "P@10": 0.9,
       "HR@10": 1.0,
-      "nDCG@10": 1.0,
-      "P@20": 0.95,
+      "nDCG@10": 0.7799,
+      "P@20": 0.9,
       "HR@20": 1.0,
-      "nDCG@20": 0.9652,
-      "P@50": 0.92,
+      "nDCG@20": 0.8251,
+      "P@50": 0.9,
       "HR@50": 1.0,
-      "nDCG@50": 0.9358,
-      "nDCG_g@5": 1.0,
-      "nDCG_g@10": 1.0,
-      "nDCG_g@20": 0.9826,
-      "nDCG_g@50": 0.9679,
-      "MRR": 1.0,
+      "nDCG@50": 0.8573,
+      "nDCG_g@5": 0.8304,
+      "nDCG_g@10": 0.89,
+      "nDCG_g@20": 0.9125,
+      "nDCG_g@50": 0.9211,
+      "MRR": 0.5,
       "Tiempo_ms": 0.0
     },
     "B3 — SBERT puro": {
@@ -94,13 +94,13 @@
       "P@20": 1.0,
       "HR@20": 1.0,
       "nDCG@20": 1.0,
-      "P@50": 1.0,
+      "P@50": 0.98,
       "HR@50": 1.0,
-      "nDCG@50": 1.0,
+      "nDCG@50": 0.9845,
       "nDCG_g@5": 1.0,
       "nDCG_g@10": 1.0,
       "nDCG_g@20": 1.0,
-      "nDCG_g@50": 1.0,
+      "nDCG_g@50": 0.9922,
       "MRR": 1.0,
       "Tiempo_ms": 0.0
     }
@@ -108,30 +108,30 @@
   "mejora_relativa": {
     "B0 — Keyword Match": {
       "P@5": 25.0,
-      "P@10": 25.0,
-      "P@20": 100.0,
-      "nDCG@5": 51.3,
-      "nDCG@10": 39.6,
-      "nDCG@20": 85.1,
-      "MRR": 100.0
+      "P@10": 11.1,
+      "P@20": 42.9,
+      "nDCG@5": 17.1,
+      "nDCG@10": 10.5,
+      "nDCG@20": 31.6,
+      "MRR": 0.0
     },
     "B1 — Jaccard BoW": {
       "P@5": 0.0,
       "P@10": 0.0,
-      "P@20": 5.3,
+      "P@20": 0.0,
       "nDCG@5": 0.0,
       "nDCG@10": 0.0,
-      "nDCG@20": 3.5,
+      "nDCG@20": 0.0,
       "MRR": 0.0
     },
     "B2 — TF-IDF": {
-      "P@5": 0.0,
-      "P@10": 0.0,
-      "P@20": 5.3,
-      "nDCG@5": 0.0,
-      "nDCG@10": 0.0,
-      "nDCG@20": 3.6,
-      "MRR": 0.0
+      "P@5": 25.0,
+      "P@10": 11.1,
+      "P@20": 11.1,
+      "nDCG@5": 51.3,
+      "nDCG@10": 28.2,
+      "nDCG@20": 21.2,
+      "MRR": 100.0
     },
     "B3 — SBERT puro": {
       "P@5": 0.0,
@@ -146,129 +146,139 @@
   "overlap_top10_tfidf_sbert": {
     "global_pct": 0.0,
     "global_jaccard": 0.0,
-    "promedio_por_keyword_pct": 36.4,
+    "promedio_por_keyword_pct": 34.5,
     "por_keyword": {
       "BI / Analytics": 70.0,
       "Continuous Improvement": 70.0,
-      "Ingeniero Industrial": 60.0,
-      "Gerente de Operaciones": 50.0,
-      "Supply Chain": 50.0,
-      "Python Developer": 50.0,
-      "Finanzas / CAPEX": 20.0,
+      "Supply Chain": 70.0,
+      "Python Developer": 60.0,
+      "Ingeniero Industrial": 50.0,
+      "Gerente de Operaciones": 20.0,
       "Data Scientist": 20.0,
+      "Compras / Procurement": 10.0,
       "Excel / VBA": 10.0,
-      "Compras / Procurement": 0.0,
+      "Finanzas / CAPEX": 0.0,
       "Control de Gestión": 0.0
     }
   },
   "p10_global_vs_por_keyword": {
     "B0 — Keyword Match": {
-      "P10_global": 0.8,
-      "P10_macro_kw": 0.3,
-      "delta_P10": -0.5,
-      "nDCG10_global": 0.7163,
-      "nDCG10_macro_kw": 0.3716
+      "P10_global": 0.9,
+      "P10_macro_kw": 0.3182,
+      "delta_P10": -0.5818,
+      "nDCG10_global": 0.9052,
+      "nDCG10_macro_kw": 0.4078
     },
     "B1 — Jaccard BoW": {
       "P10_global": 1.0,
-      "P10_macro_kw": 0.6455,
-      "delta_P10": -0.3545,
+      "P10_macro_kw": 0.6545,
+      "delta_P10": -0.3455,
       "nDCG10_global": 1.0,
-      "nDCG10_macro_kw": 0.7568
+      "nDCG10_macro_kw": 0.7783
     },
     "B2 — TF-IDF": {
-      "P10_global": 1.0,
-      "P10_macro_kw": 0.6091,
-      "delta_P10": -0.3909,
-      "nDCG10_global": 1.0,
-      "nDCG10_macro_kw": 0.7604
+      "P10_global": 0.9,
+      "P10_macro_kw": 0.6727,
+      "delta_P10": -0.2273,
+      "nDCG10_global": 0.7799,
+      "nDCG10_macro_kw": 0.7735
     },
     "B3 — SBERT puro": {
       "P10_global": 1.0,
-      "P10_macro_kw": 0.8273,
-      "delta_P10": -0.1727,
+      "P10_macro_kw": 0.8455,
+      "delta_P10": -0.1545,
       "nDCG10_global": 1.0,
       "nDCG10_macro_kw": 1.0
     },
     "S  — SBERT Híbrido": {
       "P10_global": 1.0,
-      "P10_macro_kw": 0.8182,
-      "delta_P10": -0.1818,
+      "P10_macro_kw": 0.8273,
+      "delta_P10": -0.1727,
       "nDCG10_global": 1.0,
-      "nDCG10_macro_kw": 0.9856
+      "nDCG10_macro_kw": 0.9778
     }
   },
   "representacion_fuente_topk": {
     "top_20": {
       "linkedin": {
-        "pct_corpus": 62.9,
+        "pct_corpus": 54.4,
         "pct_topk": 10.0,
-        "indice_representacion": 0.16
+        "indice_representacion": 0.18
+      },
+      "computrabajo": {
+        "pct_corpus": 13.5,
+        "pct_topk": 0.0,
+        "indice_representacion": 0.0
       },
       "kitempleo": {
-        "pct_corpus": 15.3,
+        "pct_corpus": 13.2,
         "pct_topk": 55.0,
-        "indice_representacion": 3.59
+        "indice_representacion": 4.15
       },
       "bumeran": {
-        "pct_corpus": 8.4,
+        "pct_corpus": 7.3,
         "pct_topk": 20.0,
-        "indice_representacion": 2.37
+        "indice_representacion": 2.74
       },
       "randstad": {
-        "pct_corpus": 8.0,
+        "pct_corpus": 6.9,
         "pct_topk": 5.0,
-        "indice_representacion": 0.62
+        "indice_representacion": 0.72
       },
       "zonajobs": {
-        "pct_corpus": 2.6,
+        "pct_corpus": 2.3,
         "pct_topk": 5.0,
-        "indice_representacion": 1.9
+        "indice_representacion": 2.19
       },
       "getonboard": {
-        "pct_corpus": 2.5,
+        "pct_corpus": 2.1,
         "pct_topk": 5.0,
-        "indice_representacion": 2.03
+        "indice_representacion": 2.35
       },
       "adecco": {
-        "pct_corpus": 0.3,
+        "pct_corpus": 0.2,
         "pct_topk": 0.0,
         "indice_representacion": 0.0
       }
     },
     "top_50": {
       "linkedin": {
-        "pct_corpus": 62.9,
+        "pct_corpus": 54.4,
         "pct_topk": 10.0,
-        "indice_representacion": 0.16
+        "indice_representacion": 0.18
+      },
+      "computrabajo": {
+        "pct_corpus": 13.5,
+        "pct_topk": 14.0,
+        "indice_representacion": 1.04
       },
       "kitempleo": {
-        "pct_corpus": 15.3,
-        "pct_topk": 60.0,
-        "indice_representacion": 3.92
+        "pct_corpus": 13.2,
+        "pct_topk": 52.0,
+        "indice_representacion": 3.93
       },
       "bumeran": {
-        "pct_corpus": 8.4,
-        "pct_topk": 16.0,
-        "indice_representacion": 1.9
+        "pct_corpus": 7.3,
+        "pct_topk": 14.0,
+        "indice_representacion": 1.92
       },
       "randstad": {
-        "pct_corpus": 8.0,
-        "pct_topk": 6.0,
-        "indice_representacion": 0.75
+        "pct_corpus": 6.9,
+        "pct_topk": 2.0,
+        "indice_representacion": 0.29
       },
       "zonajobs": {
-        "pct_corpus": 2.6,
+        "pct_corpus": 2.3,
         "pct_topk": 6.0,
-        "indice_representacion": 2.27
+        "indice_representacion": 2.63
       },
       "getonboard": {
-        "pct_corpus": 2.5,
+        "pct_corpus": 2.1,
         "pct_topk": 2.0,
-        "indice_representacion": 0.81
+        "indice_representacion": 0.94
       },
       "adecco": {
-        "pct_corpus": 0.3,
+        "pct_corpus": 0.2,
         "pct_topk": 0.0,
         "indice_representacion": 0.0
       }
