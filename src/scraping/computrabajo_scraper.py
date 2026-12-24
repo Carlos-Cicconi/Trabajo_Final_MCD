@@ -257,8 +257,9 @@ class ComputrabajoScraper:
                 self.seen_ids.add(job_id)
 
                 # --- Título ---
-                titulo_tag = card.find("h2") or card.find("h3")
-                titulo = titulo_tag.get_text(strip=True) if titulo_tag else "N/A"
+                # Solo el texto del enlace: el <h2> incluye etiquetas ocultas
+                # ("Postulado", "Vista") que se pegaban al título
+                titulo = link_tag.get_text(strip=True) or "N/A"
 
                 # --- Empresa ---
                 empresa_tag = card.find("a", class_=lambda c: c and "company" in (c or "").lower())
