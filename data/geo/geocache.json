@@ -1,0 +1,3462 @@
+{
+ "Pilar, Buenos Aires": {
+  "lat": -34.4570918,
+  "lon": -58.9141609,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Neuquén, Neuquén": {
+  "lat": -38.9519679,
+  "lon": -68.0591741,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Rincón de los Sauces": {
+  "lat": -37.390188,
+  "lon": -68.9252566,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Provincia de Buenos Aires": {
+  "lat": -36.3789925,
+  "lon": -60.3855889,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "provincia"
+ },
+ "Rafaela, Santa Fe": {
+  "lat": -31.2526923,
+  "lon": -61.4916758,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Bragado": {
+  "lat": -35.1155766,
+  "lon": -60.489771,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Neuquen, Neuquén": {
+  "lat": -38.9519679,
+  "lon": -68.0591741,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Ricardone, Santa Fe, Argentina": {
+  "lat": -32.7706675,
+  "lon": -60.7841945,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Libertador Gral. San Martín, Jujuy": {},
+ "Villa Carlos Paz, Córdoba": {
+  "lat": -31.4183774,
+  "lon": -64.4936985,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "General Rodriguez, Buenos Aires": {
+  "lat": -34.6082302,
+  "lon": -58.9522206,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Córdoba, Córdoba": {
+  "lat": -31.4166867,
+  "lon": -64.1834193,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Don Torcuato, Buenos Aires": {
+  "lat": -34.4886587,
+  "lon": -58.6266492,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Martín, Buenos Aires": {
+  "lat": -34.5771577,
+  "lon": -58.5377237,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Luis": {
+  "lat": -33.8985562,
+  "lon": -66.0614179,
+  "pais": "ar",
+  "provincia": "San Luis",
+  "precision": "provincia"
+ },
+ "San Nicolás de Los Arroyos": {
+  "lat": -33.3277089,
+  "lon": -60.2165909,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Mar del Plata, Buenos Aires": {
+  "lat": -37.9976168,
+  "lon": -57.5482079,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Cañuelas": {
+  "lat": -35.0540248,
+  "lon": -58.7617379,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Vicente López, Buenos Aires": {
+  "lat": -34.525763,
+  "lon": -58.4748977,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Villa Soldati": {
+  "lat": -34.6622843,
+  "lon": -58.4410592,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Quilmes": {
+  "lat": -34.7257054,
+  "lon": -58.2630762,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Mendoza, Mendoza": {
+  "lat": -32.8894155,
+  "lon": -68.8446177,
+  "pais": "ar",
+  "provincia": "Mendoza",
+  "precision": "ciudad"
+ },
+ "tucuman, Tucuman": {
+  "lat": -26.8303703,
+  "lon": -65.2038133,
+  "pais": "ar",
+  "provincia": "Tucumán",
+  "precision": "ciudad"
+ },
+ "Cordoba, Cordoba": {
+  "lat": -31.4166867,
+  "lon": -64.1834193,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "San Isidro, Buenos Aires": {
+  "lat": -34.4739792,
+  "lon": -58.5264866,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Olivos": {
+  "lat": -34.5110708,
+  "lon": -58.4901197,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Ciudad Autónoma de Buenos Aires, Argentina": {
+  "lat": -34.6095579,
+  "lon": -58.3887904,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Capitán Bermudez, Santa Fe, Argentina": {
+  "lat": -32.8166653,
+  "lon": -60.7166716,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Rosario del Tala": {
+  "lat": -32.3008178,
+  "lon": -59.138887,
+  "pais": "ar",
+  "provincia": "Entre Ríos",
+  "precision": "ciudad"
+ },
+ "Tigre, Buenos Aires": {
+  "lat": -34.4235341,
+  "lon": -58.5817628,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Rosario, Santa Fe, Argentina": {
+  "lat": -32.9593609,
+  "lon": -60.6617024,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Quilmes, Buenos Aires": {
+  "lat": -34.7257054,
+  "lon": -58.2630762,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Tapiales, Buenos Aires": {
+  "lat": -34.6989737,
+  "lon": -58.5077841,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Pilar": {
+  "lat": -34.4570918,
+  "lon": -58.9141609,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "El Tala": {
+  "lat": -26.1104193,
+  "lon": -65.2778439,
+  "pais": "ar",
+  "provincia": "Salta",
+  "precision": "ciudad"
+ },
+ "Bahia Blanca, Buenos Aires": {
+  "lat": -38.7176522,
+  "lon": -62.2654871,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Tristán Suárez, Buenos Aires": {
+  "lat": -34.8894215,
+  "lon": -58.5678483,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Mendoza": {
+  "lat": -34.5970325,
+  "lon": -68.7304797,
+  "pais": "ar",
+  "provincia": "Mendoza",
+  "precision": "provincia"
+ },
+ "San Francisco, Córdoba": {
+  "lat": -31.4249815,
+  "lon": -62.0840299,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Junín, Buenos Aires": {
+  "lat": -34.5934412,
+  "lon": -60.9461678,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Olavarria, Buenos Aires": {
+  "lat": -36.8938752,
+  "lon": -60.3231676,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Ituzaingó, Buenos Aires": {
+  "lat": -34.6583293,
+  "lon": -58.6671441,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "El Tala, Buenos Aires": {
+  "lat": -35.4532549,
+  "lon": -58.8261872,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Chile": {
+  "lat": -31.7613365,
+  "lon": -71.3187697,
+  "pais": "cl",
+  "provincia": "",
+  "precision": "país"
+ },
+ "San Fernando": {
+  "lat": -34.4471919,
+  "lon": -58.5701505,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Villa San Andrés, Buenos Aires": {
+  "lat": -34.5652071,
+  "lon": -58.5444779,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Alta Gracia, Córdoba": {
+  "lat": -31.6578916,
+  "lon": -64.4338563,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "rosario, Santa Fe": {
+  "lat": -32.9593609,
+  "lon": -60.6617024,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Florencio Varela, Buenos Aires": {
+  "lat": -34.8044384,
+  "lon": -58.2783224,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "salta, Salta": {
+  "lat": -24.7892946,
+  "lon": -65.4103194,
+  "pais": "ar",
+  "provincia": "Salta",
+  "precision": "ciudad"
+ },
+ "Martínez, Buenos Aires": {
+  "lat": -34.4939666,
+  "lon": -58.510352,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Ushuaia, Tierra del Fuego": {
+  "lat": -54.807306,
+  "lon": -68.3084133,
+  "pais": "ar",
+  "provincia": "Tierra del Fuego",
+  "precision": "ciudad"
+ },
+ "San Juan": {
+  "lat": -30.7054363,
+  "lon": -69.1988222,
+  "pais": "ar",
+  "provincia": "San Juan",
+  "precision": "provincia"
+ },
+ "Rosario, Santa Fe": {
+  "lat": -32.9593609,
+  "lon": -60.6617024,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Campana, Buenos Aires": {
+  "lat": -34.1636631,
+  "lon": -58.9586837,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Salvador de Jujuy, Jujuy": {
+  "lat": -24.1852569,
+  "lon": -65.2994789,
+  "pais": "ar",
+  "provincia": "Jujuy",
+  "precision": "ciudad"
+ },
+ "Villa Martelli, Buenos Aires": {
+  "lat": -34.5503634,
+  "lon": -58.510576,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Florida": {
+  "lat": -34.5322058,
+  "lon": -58.4937312,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Córdoba": {
+  "lat": -31.4166867,
+  "lon": -64.1834193,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Ingeniero Pablo Nogués": {
+  "lat": -34.4793139,
+  "lon": -58.6989198,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Salta, Salta": {
+  "lat": -24.7892946,
+  "lon": -65.4103194,
+  "pais": "ar",
+  "provincia": "Salta",
+  "precision": "ciudad"
+ },
+ "San Martin, Buenos Aires": {
+  "lat": -34.5771577,
+  "lon": -58.5377237,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Buenos Aires, Buenos Aires": {
+  "lat": -37.297371,
+  "lon": -59.1555837,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "El Palomar": {
+  "lat": -34.6225227,
+  "lon": -58.595568,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Santa Fe, Santa Fe": {
+  "lat": -31.6474914,
+  "lon": -60.6428557,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Tránsito, Córdoba": {
+  "lat": -31.4242807,
+  "lon": -63.1944565,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Valentín Alsina, Buenos Aires": {
+  "lat": -34.6719714,
+  "lon": -58.4130153,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Cordoba Capital, Córdoba": {
+  "lat": -31.4166867,
+  "lon": -64.1834193,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Fontana, Chaco": {
+  "lat": -27.4172158,
+  "lon": -59.0342223,
+  "pais": "ar",
+  "provincia": "Chaco",
+  "precision": "ciudad"
+ },
+ "Lomas de Zamora, Buenos Aires": {
+  "lat": -34.7572582,
+  "lon": -58.4026638,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Luján de Cuyo, Mendoza": {
+  "lat": -33.1085238,
+  "lon": -69.0129984,
+  "pais": "ar",
+  "provincia": "Mendoza",
+  "precision": "ciudad"
+ },
+ "Pto. Ibicuy, Entre Ríos": {
+  "lat": -33.7424165,
+  "lon": -59.1575791,
+  "pais": "ar",
+  "provincia": "Entre Ríos",
+  "precision": "ciudad"
+ },
+ "Río Cuarto": {
+  "lat": -33.1237585,
+  "lon": -64.3489782,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Balcarce, Buenos Aires": {
+  "lat": -37.846399,
+  "lon": -58.2554648,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Río Tercero, Córdoba": {
+  "lat": -32.1767655,
+  "lon": -64.1129881,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Puerto General San Martín, Santa Fe, Argentina": {
+  "lat": -32.7116197,
+  "lon": -60.7341243,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Rosario": {
+  "lat": -32.9593609,
+  "lon": -60.6617024,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Ciudad Madero, Buenos Aires": {
+  "lat": -34.6884434,
+  "lon": -58.4999411,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "san justo, Buenos Aires": {
+  "lat": -34.6774186,
+  "lon": -58.5607837,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Monte Grande, Buenos Aires": {
+  "lat": -34.8192731,
+  "lon": -58.4664257,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Neuquén": {
+  "lat": -38.8502546,
+  "lon": -69.832275,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "provincia"
+ },
+ "Arroyo Seco, Santa Fe, Argentina": {
+  "lat": -33.154614,
+  "lon": -60.5082223,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Villa Gobernador Gálvez, Santa Fe, Argentina": {
+  "lat": -33.0250796,
+  "lon": -60.633744,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Fray Luis Beltran, Mendoza": {
+  "lat": -33.0068254,
+  "lon": -68.6497247,
+  "pais": "ar",
+  "provincia": "Mendoza",
+  "precision": "ciudad"
+ },
+ "Caleta Olivia, Santa Cruz": {
+  "lat": -46.442117,
+  "lon": -67.5175069,
+  "pais": "ar",
+  "provincia": "Santa Cruz",
+  "precision": "ciudad"
+ },
+ "Moreno, Buenos Aires": {
+  "lat": -34.6396556,
+  "lon": -58.7898326,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Don Torcuato, Tigre, Buenos Aires": {
+  "lat": -34.4886587,
+  "lon": -58.6266492,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Martínez": {
+  "lat": -34.4939666,
+  "lon": -58.510352,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Bahía Blanca, Buenos Aires": {
+  "lat": -38.7176522,
+  "lon": -62.2654871,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Justo": {
+  "lat": -34.6774186,
+  "lon": -58.5607837,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Microcentro": {
+  "lat": -34.6016774,
+  "lon": -58.3759305,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Avellaneda, Buenos Aires": {
+  "lat": -34.6648394,
+  "lon": -58.3628061,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Parque Patricios": {
+  "lat": -34.6384945,
+  "lon": -58.4063149,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Munro, Buenos Aires": {
+  "lat": -34.5296066,
+  "lon": -58.5220231,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Dock Sud, Buenos Aires": {
+  "lat": -34.6522029,
+  "lon": -58.3470596,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Lanús, Buenos Aires": {
+  "lat": -34.7073871,
+  "lon": -58.3905998,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Santa Cruz, Chubut": {
+  "lat": -45.8704655,
+  "lon": -67.5063063,
+  "pais": "ar",
+  "provincia": "Chubut",
+  "precision": "ciudad"
+ },
+ "CIUDAD DE BUENOS AIRES - PALERMO, Buenos Aires": {
+  "lat": -34.5594364,
+  "lon": -58.4146299,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Rosario, Santa Fé": {
+  "lat": -32.9593609,
+  "lon": -60.6617024,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Río Primero": {
+  "lat": -31.2650072,
+  "lon": -63.4909969,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Tandil": {
+  "lat": -37.3282887,
+  "lon": -59.1356957,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Lomas de Zamora": {
+  "lat": -34.7572582,
+  "lon": -58.4026638,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "La Tablada": {
+  "lat": -34.6867073,
+  "lon": -58.5298812,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "General Belgrano": {
+  "lat": -35.765718,
+  "lon": -58.4972221,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Centro": {
+  "lat": -31.5368544,
+  "lon": -68.5218006,
+  "pais": "ar",
+  "provincia": "San Juan",
+  "precision": "ciudad"
+ },
+ "San Juan, San Juan": {
+  "lat": -31.5370909,
+  "lon": -68.5251802,
+  "pais": "ar",
+  "provincia": "San Juan",
+  "precision": "ciudad"
+ },
+ "Villa del Totoral, Córdoba": {
+  "lat": -30.7046103,
+  "lon": -64.068164,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Lomas del Mirador, Buenos Aires": {
+  "lat": -34.663145,
+  "lon": -58.5288492,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Pueblo Gral. San Martín, Santa Fe": {},
+ "Lujan De Cuyo, Mendoza": {
+  "lat": -33.1085238,
+  "lon": -69.0129984,
+  "pais": "ar",
+  "provincia": "Mendoza",
+  "precision": "ciudad"
+ },
+ "Neuquén, Neuquen": {
+  "lat": -38.9519679,
+  "lon": -68.0591741,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Ciudadela, Buenos Aires": {
+  "lat": -34.6399307,
+  "lon": -58.5411322,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Fray Luis Beltrán, Santa Fe, Argentina": {
+  "lat": -32.7874256,
+  "lon": -60.7295083,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Colombia": {
+  "lat": 4.099917,
+  "lon": -72.9088133,
+  "pais": "co",
+  "provincia": "",
+  "precision": "país"
+ },
+ "General Pico, La Pampa": {
+  "lat": -35.6591085,
+  "lon": -63.7576103,
+  "pais": "ar",
+  "provincia": "La Pampa",
+  "precision": "ciudad"
+ },
+ "Carlos Spegazzini, Buenos Aires": {
+  "lat": -34.9104245,
+  "lon": -58.5931172,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Caseros, Buenos Aires": {
+  "lat": -34.607366,
+  "lon": -58.5661311,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Viedma, Rio Negro": {
+  "lat": -40.8084274,
+  "lon": -62.994722,
+  "pais": "ar",
+  "provincia": "Río Negro",
+  "precision": "ciudad"
+ },
+ "Martinez, Buenos Aires": {
+  "lat": -34.4939666,
+  "lon": -58.510352,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Tristán Suárez": {
+  "lat": -34.8894215,
+  "lon": -58.5678483,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Victoria, Buenos Aires": {
+  "lat": -34.4541012,
+  "lon": -58.5407091,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Ezeiza, Buenos Aires": {
+  "lat": -34.8168141,
+  "lon": -58.5474234,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Tucuman, Tucuman": {
+  "lat": -26.8303703,
+  "lon": -65.2038133,
+  "pais": "ar",
+  "provincia": "Tucumán",
+  "precision": "ciudad"
+ },
+ "Lujan, Buenos Aires": {
+  "lat": -34.5661734,
+  "lon": -59.1152598,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Comodoro Rivadavia, Chubut": {
+  "lat": -45.8632024,
+  "lon": -67.4752615,
+  "pais": "ar",
+  "provincia": "Chubut",
+  "precision": "ciudad"
+ },
+ "Recreo, Santa Fe": {
+  "lat": -31.4909067,
+  "lon": -60.7354891,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Puerto Madero": {
+  "lat": -34.6103764,
+  "lon": -58.3622067,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Faribault, Minnesota, Estados Unidos": {
+  "lat": 43.6647961,
+  "lon": -93.9510501,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Maipú, Mendoza": {
+  "lat": -32.9846171,
+  "lon": -68.7882043,
+  "pais": "ar",
+  "provincia": "Mendoza",
+  "precision": "ciudad"
+ },
+ "Troy, Michigan, Estados Unidos": {
+  "lat": 42.6055893,
+  "lon": -83.1499304,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Zarate, Buenos Aires": {
+  "lat": -34.0954713,
+  "lon": -59.0245097,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Hurlingham, Buenos Aires": {
+  "lat": -34.5933423,
+  "lon": -58.6378405,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Justo, Buenos Aires": {
+  "lat": -34.6774186,
+  "lon": -58.5607837,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Funes, Santa Fe, Argentina": {
+  "lat": -32.9168704,
+  "lon": -60.8105603,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Neuquen, Neuquen": {
+  "lat": -38.9519679,
+  "lon": -68.0591741,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Escobar, Buenos Aires": {
+  "lat": -34.3453213,
+  "lon": -58.7950701,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "MAR DEL PLATA, Buenos Aires": {
+  "lat": -37.9976168,
+  "lon": -57.5482079,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Villa Lynch, Buenos Aires": {
+  "lat": -34.5914199,
+  "lon": -58.5247675,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Virasoro, Corrientes": {
+  "lat": -27.456452,
+  "lon": -58.6585875,
+  "pais": "ar",
+  "provincia": "Corrientes",
+  "precision": "ciudad"
+ },
+ "Vicente Lopez, Buenos Aires": {
+  "lat": -34.525763,
+  "lon": -58.4748977,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "9 de Abril, Buenos Aires": {
+  "lat": -34.7553639,
+  "lon": -58.4853799,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Gastonia, Carolina del Norte, Estados Unidos": {
+  "lat": 35.2622654,
+  "lon": -81.1838186,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Senillosa, Neuquén": {
+  "lat": -39.0134511,
+  "lon": -68.4267867,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Puerto Deseado, Santa Cruz": {
+  "lat": -47.7516166,
+  "lon": -65.9013234,
+  "pais": "ar",
+  "provincia": "Santa Cruz",
+  "precision": "ciudad"
+ },
+ "Lanús Oeste, Buenos Aires": {
+  "lat": -34.703104,
+  "lon": -58.395347,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Gulfport, Mississippi, Estados Unidos": {
+  "lat": 30.3674198,
+  "lon": -89.0928155,
+  "pais": "us",
+  "provincia": "Misisipi",
+  "precision": "ciudad"
+ },
+ "Pérez, Santa Fe, Argentina": {
+  "lat": -32.9982237,
+  "lon": -60.7708529,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Hiram, Ohio, Estados Unidos": {
+  "lat": 41.312555,
+  "lon": -81.14371,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Beccar, Buenos Aires": {
+  "lat": -34.4607086,
+  "lon": -58.5265781,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Etna, Ohio, Estados Unidos": {
+  "lat": 39.957562,
+  "lon": -82.6819548,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Temperley, Buenos Aires": {
+  "lat": -34.7758816,
+  "lon": -58.3971199,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Apto discapacidad": {},
+ "neuquén, Neuquen": {
+  "lat": -38.9519679,
+  "lon": -68.0591741,
+  "pais": "ar",
+  "provincia": "Neuquén",
+  "precision": "ciudad"
+ },
+ "Venado Tuerto, Santa Fe": {
+  "lat": -33.7455871,
+  "lon": -61.9686068,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Plano, Texas, Estados Unidos": {
+  "lat": 33.0136764,
+  "lon": -96.6925096,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "San Luis, San Luis": {
+  "lat": -33.3020736,
+  "lon": -66.3369577,
+  "pais": "ar",
+  "provincia": "San Luis",
+  "precision": "ciudad"
+ },
+ "Winston-Salem, Carolina del Norte, Estados Unidos": {
+  "lat": 36.0998131,
+  "lon": -80.2440518,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Melville, Nueva York, Estados Unidos": {
+  "lat": 40.7835914,
+  "lon": -73.4075575,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "3 de Febrero, Buenos Aires": {
+  "lat": -34.5718753,
+  "lon": -58.4251993,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Miguel, Buenos Aires": {
+  "lat": -34.543006,
+  "lon": -58.711966,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "San Fernando, Buenos Aires": {
+  "lat": -34.4471919,
+  "lon": -58.5701505,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Bernal Oeste, Buenos Aires": {
+  "lat": -34.7203749,
+  "lon": -58.3029726,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Wickliffe, Ohio, Estados Unidos": {
+  "lat": 41.605327,
+  "lon": -81.453449,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Belgrano": {
+  "lat": -31.6376037,
+  "lon": -60.6870912,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "san Isidro, Buenos Aires": {
+  "lat": -34.4739792,
+  "lon": -58.5264866,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Seattle": {
+  "lat": -34.5817151,
+  "lon": -58.425632,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Elgin, Illinois, Estados Unidos": {
+  "lat": 42.03726,
+  "lon": -88.2810994,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Jacksonville, Florida, Estados Unidos": {
+  "lat": 30.3262247,
+  "lon": -81.6579179,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Nueva York, Nueva York, Estados Unidos": {
+  "lat": 40.7127281,
+  "lon": -74.0060152,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Noroeste, Santa Fe, Argentina": {
+  "lat": -32.9225002,
+  "lon": -60.7331056,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Santo Tome, Santa Fe": {
+  "lat": -31.6630458,
+  "lon": -60.7618282,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Sunnyvale, California, Estados Unidos": {
+  "lat": 37.3688301,
+  "lon": -122.036349,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Las Vegas": {
+  "lat": -31.6761089,
+  "lon": -60.7932794,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Grantsville, Utah, Estados Unidos": {
+  "lat": 40.6000817,
+  "lon": -112.463531,
+  "pais": "us",
+  "provincia": "Utah",
+  "precision": "ciudad"
+ },
+ "Loma Hermosa, Buenos Aires": {
+  "lat": -34.5693506,
+  "lon": -58.6015817,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Detroit, Michigan, Estados Unidos": {
+  "lat": 42.3315509,
+  "lon": -83.0466403,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Irving, Texas, Estados Unidos": {
+  "lat": 32.8295183,
+  "lon": -96.9442177,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Charlotte, Carolina del Norte, Estados Unidos": {
+  "lat": 35.2272086,
+  "lon": -80.8430827,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Las Grutas, Río Negro": {
+  "lat": -40.9938214,
+  "lon": -65.476336,
+  "pais": "ar",
+  "provincia": "Río Negro",
+  "precision": "ciudad"
+ },
+ "Boynton Beach, Florida, Estados Unidos": {
+  "lat": 26.5289139,
+  "lon": -80.058141,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Tulsa, Oklahoma, Estados Unidos": {
+  "lat": 36.1563122,
+  "lon": -95.9927516,
+  "pais": "us",
+  "provincia": "Oklahoma",
+  "precision": "ciudad"
+ },
+ "Llavallol, Buenos Aires": {
+  "lat": -34.7965742,
+  "lon": -58.4301778,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Novato, California, Estados Unidos": {
+  "lat": 38.1061979,
+  "lon": -122.5681191,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Santa Ana, California, Estados Unidos": {
+  "lat": 33.7494951,
+  "lon": -117.873221,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Atlanta": {
+  "lat": -34.5942673,
+  "lon": -58.4486027,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Munro": {
+  "lat": -34.5296066,
+  "lon": -58.5220231,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Spokane, Washington, Estados Unidos": {
+  "lat": 47.6571934,
+  "lon": -117.42351,
+  "pais": "us",
+  "provincia": "Washington",
+  "precision": "ciudad"
+ },
+ "Adrogué, Buenos Aires": {
+  "lat": -34.7973853,
+  "lon": -58.3885508,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "McDonough, Georgia, Estados Unidos": {
+  "lat": 33.4473361,
+  "lon": -84.1468616,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Dallas-Fort Worth": {
+  "lat": 32.8962047,
+  "lon": -97.0458529,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Austin, Texas, Estados Unidos": {
+  "lat": 30.2649261,
+  "lon": -97.7474086,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Country Club Hills, Illinois, Estados Unidos": {
+  "lat": 41.5680898,
+  "lon": -87.7203257,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Palmer, Massachusetts, Estados Unidos": {
+  "lat": 42.1574489,
+  "lon": -72.3299783,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Cottage Grove, Minnesota, Estados Unidos": {
+  "lat": 44.8277446,
+  "lon": -92.9438218,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Washington, Distrito de Columbia, Estados Unidos": {
+  "lat": 38.8950982,
+  "lon": -77.0363849,
+  "pais": "us",
+  "provincia": "Distrito de Columbia",
+  "precision": "ciudad"
+ },
+ "Benavídez, Buenos Aires": {
+  "lat": -34.409311,
+  "lon": -58.68455,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Greenwood, Carolina del Sur, Estados Unidos": {
+  "lat": 34.1489805,
+  "lon": -82.112882,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Canton, Massachusetts, Estados Unidos": {
+  "lat": 42.1584324,
+  "lon": -71.1447732,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Vandalia, Ohio, Estados Unidos": {
+  "lat": 39.8906122,
+  "lon": -84.1988308,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Baltimore, Maryland, Estados Unidos": {
+  "lat": 39.2908816,
+  "lon": -76.610759,
+  "pais": "us",
+  "provincia": "Maryland",
+  "precision": "ciudad"
+ },
+ "Houston, Texas, Estados Unidos": {
+  "lat": 29.7589382,
+  "lon": -95.3676974,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Phoenix, Arizona, Estados Unidos": {
+  "lat": 33.4484367,
+  "lon": -112.074141,
+  "pais": "us",
+  "provincia": "Arizona",
+  "precision": "ciudad"
+ },
+ "Orange, California, Estados Unidos": {
+  "lat": 33.750631,
+  "lon": -117.8722311,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Redondo Beach, California, Estados Unidos": {
+  "lat": 33.8398289,
+  "lon": -118.3845942,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Central Islip, Nueva York, Estados Unidos": {
+  "lat": 40.7807275,
+  "lon": -73.192822,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Chaco, Chaco": {
+  "lat": -27.2087285,
+  "lon": -61.1817654,
+  "pais": "ar",
+  "provincia": "Chaco",
+  "precision": "ciudad"
+ },
+ "Henrico, Virginia, Estados Unidos": {
+  "lat": 37.5131191,
+  "lon": -77.3465081,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Boise, Idaho, Estados Unidos": {
+  "lat": 43.6166163,
+  "lon": -116.200886,
+  "pais": "us",
+  "provincia": "Idaho",
+  "precision": "ciudad"
+ },
+ "Estados Unidos": {
+  "lat": 39.7837304,
+  "lon": -100.445882,
+  "pais": "us",
+  "provincia": "",
+  "precision": "país"
+ },
+ "Riverside, California, Estados Unidos": {
+  "lat": 33.9732079,
+  "lon": -117.3730926,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Sacramento, California, Estados Unidos": {
+  "lat": 38.5810606,
+  "lon": -121.493895,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Lake Mary, Florida, Estados Unidos": {
+  "lat": 28.7562749,
+  "lon": -81.322093,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Nashville, Tennessee, Estados Unidos": {
+  "lat": 36.1622767,
+  "lon": -86.7742984,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Capitán Sarmiento": {
+  "lat": -34.171201,
+  "lon": -59.7936199,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Melbourne, Florida, Estados Unidos": {
+  "lat": 28.0785034,
+  "lon": -80.6077908,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Farmers Branch, Texas, Estados Unidos": {
+  "lat": 32.9265668,
+  "lon": -96.8960916,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Gilbert, Arizona, Estados Unidos": {
+  "lat": 33.3064687,
+  "lon": -111.739354,
+  "pais": "us",
+  "provincia": "Arizona",
+  "precision": "ciudad"
+ },
+ "Hampton, Virginia, Estados Unidos": {
+  "lat": 37.0264414,
+  "lon": -76.3442846,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Berkeley, California, Estados Unidos": {
+  "lat": 37.8708393,
+  "lon": -122.272863,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Boston, Massachusetts, Estados Unidos": {
+  "lat": 42.3588336,
+  "lon": -71.0578303,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Cartersville, Georgia, Estados Unidos": {
+  "lat": 34.1652304,
+  "lon": -84.7997613,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Reno, Nevada, Estados Unidos": {
+  "lat": 39.5261788,
+  "lon": -119.812658,
+  "pais": "us",
+  "provincia": "Nevada",
+  "precision": "ciudad"
+ },
+ "Farmingdale, Nueva York, Estados Unidos": {
+  "lat": 40.7328811,
+  "lon": -73.4458564,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Baytown, Texas, Estados Unidos": {
+  "lat": 29.7355047,
+  "lon": -94.9774274,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Mebane, Carolina del Norte, Estados Unidos": {
+  "lat": 36.0959715,
+  "lon": -79.2669619,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Urbana, Ohio, Estados Unidos": {
+  "lat": 40.1083912,
+  "lon": -83.7524298,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "San Diego, California, Estados Unidos": {
+  "lat": 32.7157062,
+  "lon": -117.1638284,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Lewisville, Texas, Estados Unidos": {
+  "lat": 33.046233,
+  "lon": -96.994174,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Frankfort, Kentucky, Estados Unidos": {
+  "lat": 38.2009055,
+  "lon": -84.8732836,
+  "pais": "us",
+  "provincia": "Kentucky",
+  "precision": "ciudad"
+ },
+ "West Valley City, Utah, Estados Unidos": {
+  "lat": 40.6967891,
+  "lon": -111.9866954,
+  "pais": "us",
+  "provincia": "Utah",
+  "precision": "ciudad"
+ },
+ "Charleston, Carolina del Sur, Estados Unidos": {
+  "lat": 32.8210095,
+  "lon": -79.9561147,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Appleton-Oshkosh-Neenah": {},
+ "Richmond, Virginia, Estados Unidos": {
+  "lat": 37.5385087,
+  "lon": -77.43428,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Irwindale, California, Estados Unidos": {
+  "lat": 34.1069927,
+  "lon": -117.934214,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Ciudad de Buenos Aires": {
+  "lat": -34.6095579,
+  "lon": -58.3887904,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Lincoln, Missouri, Estados Unidos": {
+  "lat": 39.0605477,
+  "lon": -90.959359,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "Orlando, Florida, Estados Unidos": {
+  "lat": 28.5421218,
+  "lon": -81.379045,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Fort Myers, Florida, Estados Unidos": {
+  "lat": 26.640628,
+  "lon": -81.8723084,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Pittsburgh, Pennsylvania, Estados Unidos": {
+  "lat": 40.4406968,
+  "lon": -80.0025666,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Shakopee, Minnesota, Estados Unidos": {
+  "lat": 44.7980186,
+  "lon": -93.5268986,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Hamlet, Carolina del Norte, Estados Unidos": {
+  "lat": 34.8863657,
+  "lon": -79.6972143,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Houston": {
+  "lat": 29.7589382,
+  "lon": -95.3676974,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Virginia Beach, Virginia, Estados Unidos": {
+  "lat": 36.8496579,
+  "lon": -75.9760751,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Boulogne, Buenos Aires": {
+  "lat": -34.509026,
+  "lon": -58.5648877,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Davenport, Iowa, Estados Unidos": {
+  "lat": 41.5224692,
+  "lon": -90.5756401,
+  "pais": "us",
+  "provincia": "Iowa",
+  "precision": "ciudad"
+ },
+ "Sheboygan Falls, Wisconsin, Estados Unidos": {
+  "lat": 43.7288923,
+  "lon": -87.8114097,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Reynoldsburg, Ohio, Estados Unidos": {
+  "lat": 39.9547861,
+  "lon": -82.8121191,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Greenwood Village, Colorado, Estados Unidos": {
+  "lat": 39.6172101,
+  "lon": -104.950814,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Tampa, Florida, Estados Unidos": {
+  "lat": 27.9495104,
+  "lon": -82.4577068,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "St. Louis Park, Minnesota, Estados Unidos": {
+  "lat": 44.9475726,
+  "lon": -93.3569023,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Benton Harbor, Michigan, Estados Unidos": {
+  "lat": 42.1167065,
+  "lon": -86.4541894,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Fort Lauderdale, Florida, Estados Unidos": {
+  "lat": 26.1223084,
+  "lon": -80.1433786,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "North Charleston, Carolina del Sur, Estados Unidos": {
+  "lat": 32.8546197,
+  "lon": -79.9748103,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Deerfield, Illinois, Estados Unidos": {
+  "lat": 42.1711365,
+  "lon": -87.8445119,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Memphis, Tennessee, Estados Unidos": {
+  "lat": 35.146026,
+  "lon": -90.0517786,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Beaverton, Oregón, Estados Unidos": {
+  "lat": 45.4871723,
+  "lon": -122.80378,
+  "pais": "us",
+  "provincia": "Oregón",
+  "precision": "ciudad"
+ },
+ "Raleigh, Carolina del Norte, Estados Unidos": {
+  "lat": 35.7803977,
+  "lon": -78.6390989,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Salt Lake City, Utah, Estados Unidos": {
+  "lat": 40.7596198,
+  "lon": -111.886797,
+  "pais": "us",
+  "provincia": "Utah",
+  "precision": "ciudad"
+ },
+ "Lexington, Ohio, Estados Unidos": {
+  "lat": 40.6787196,
+  "lon": -82.5827749,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Romeoville, Illinois, Estados Unidos": {
+  "lat": 41.6475306,
+  "lon": -88.0895061,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Wailuku, Hawai, Estados Unidos": {
+  "lat": 20.8905443,
+  "lon": -156.503093,
+  "pais": "us",
+  "provincia": "Hawái",
+  "precision": "ciudad"
+ },
+ "Miami, Florida, Estados Unidos": {
+  "lat": 25.7741566,
+  "lon": -80.1935973,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Livermore, California, Estados Unidos": {
+  "lat": 37.6820583,
+  "lon": -121.768053,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Mineápolis, Minnesota, Estados Unidos": {
+  "lat": 44.9772995,
+  "lon": -93.2654692,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Huntley, Illinois, Estados Unidos": {
+  "lat": 42.1722503,
+  "lon": -88.42692,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Port Washington, Wisconsin, Estados Unidos": {
+  "lat": 43.3885538,
+  "lon": -87.8692845,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "San Antonio, Texas, Estados Unidos": {
+  "lat": 29.4246002,
+  "lon": -98.4951405,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Manitowoc, Wisconsin, Estados Unidos": {
+  "lat": 44.0998341,
+  "lon": -87.827992,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "San Luis Obispo, California, Estados Unidos": {
+  "lat": 35.3540209,
+  "lon": -120.375716,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Rock Hill, Carolina del Sur, Estados Unidos": {
+  "lat": 34.9248667,
+  "lon": -81.0250784,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Windermere, Florida, Estados Unidos": {
+  "lat": 28.4944695,
+  "lon": -81.5345547,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Mesa, Arizona, Estados Unidos": {
+  "lat": 33.4154636,
+  "lon": -111.7361591,
+  "pais": "us",
+  "provincia": "Arizona",
+  "precision": "ciudad"
+ },
+ "Grandville, Michigan, Estados Unidos": {
+  "lat": 42.909598,
+  "lon": -85.7630956,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Darien, Wisconsin, Estados Unidos": {
+  "lat": 42.6012747,
+  "lon": -88.7077382,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Kansas City, Missouri, Estados Unidos": {
+  "lat": 39.100105,
+  "lon": -94.5781416,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "Spartanburg, Carolina del Sur, Estados Unidos": {
+  "lat": 34.9498007,
+  "lon": -81.9320157,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Omaha, Nebraska, Estados Unidos": {
+  "lat": 41.2587459,
+  "lon": -95.9383758,
+  "pais": "us",
+  "provincia": "Nebraska",
+  "precision": "ciudad"
+ },
+ "Greensboro, Carolina del Norte, Estados Unidos": {
+  "lat": 36.0726355,
+  "lon": -79.7919754,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Northwood, Ohio, Estados Unidos": {
+  "lat": 41.607272,
+  "lon": -83.4688204,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Baton Rouge, Luisiana, Estados Unidos": {
+  "lat": 30.4494155,
+  "lon": -91.1869659,
+  "pais": "us",
+  "provincia": "Luisiana",
+  "precision": "ciudad"
+ },
+ "Union City, California, Estados Unidos": {
+  "lat": 37.5872576,
+  "lon": -122.0215737,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Largo, Florida, Estados Unidos": {
+  "lat": 27.9094665,
+  "lon": -82.7873244,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Los Ángeles, California, Estados Unidos": {
+  "lat": 34.0536923,
+  "lon": -118.2427676,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Concord, Carolina del Norte, Estados Unidos": {
+  "lat": 35.4094178,
+  "lon": -80.5800049,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Crown Point, Indiana, Estados Unidos": {
+  "lat": 41.4169806,
+  "lon": -87.3653136,
+  "pais": "us",
+  "provincia": "Indiana",
+  "precision": "ciudad"
+ },
+ "Fort Worth, Texas, Estados Unidos": {
+  "lat": 32.753177,
+  "lon": -97.3327459,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Madison, Alabama, Estados Unidos": {
+  "lat": 34.7736807,
+  "lon": -86.5675095,
+  "pais": "us",
+  "provincia": "Alabama",
+  "precision": "ciudad"
+ },
+ "Arlington, Virginia, Estados Unidos": {
+  "lat": 38.8769326,
+  "lon": -77.0893094,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Fayetteville, Tennessee, Estados Unidos": {
+  "lat": 35.1520267,
+  "lon": -86.5705509,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Menasha, Wisconsin, Estados Unidos": {
+  "lat": 44.2022293,
+  "lon": -88.4465361,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "McLean, Virginia, Estados Unidos": {
+  "lat": 38.9366852,
+  "lon": -77.185843,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Tonawanda, Nueva York, Estados Unidos": {
+  "lat": 43.020679,
+  "lon": -78.878383,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Cincinnati, Ohio, Estados Unidos": {
+  "lat": 39.1012809,
+  "lon": -84.5127405,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Peabody, Massachusetts, Estados Unidos": {
+  "lat": 42.5258965,
+  "lon": -70.9272446,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Fargo, Dakota del Norte, Estados Unidos": {
+  "lat": 46.877229,
+  "lon": -96.789821,
+  "pais": "us",
+  "provincia": "Dakota del Norte",
+  "precision": "ciudad"
+ },
+ "San Francisco, California, Estados Unidos": {
+  "lat": 37.7879363,
+  "lon": -122.4075201,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Saint Louis, Missouri, Estados Unidos": {
+  "lat": 38.6254063,
+  "lon": -90.190009,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "Knoxville": {
+  "lat": 35.9603948,
+  "lon": -83.9210261,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Columbus, Ohio, Estados Unidos": {
+  "lat": 39.9622601,
+  "lon": -83.0007065,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Spring, Texas, Estados Unidos": {
+  "lat": 30.070979,
+  "lon": -95.4013419,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Apex, Carolina del Norte, Estados Unidos": {
+  "lat": 35.7325352,
+  "lon": -78.8505516,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Newbern, Tennessee, Estados Unidos": {
+  "lat": 36.1132437,
+  "lon": -89.2617954,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Tucson, Arizona, Estados Unidos": {
+  "lat": 32.2228765,
+  "lon": -110.974847,
+  "pais": "us",
+  "provincia": "Arizona",
+  "precision": "ciudad"
+ },
+ "Kingsport, Tennessee, Estados Unidos": {
+  "lat": 36.550238,
+  "lon": -82.5594293,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Irvine, California, Estados Unidos": {
+  "lat": 33.6856969,
+  "lon": -117.825981,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Chandler, Arizona, Estados Unidos": {
+  "lat": 33.2879869,
+  "lon": -111.8415178,
+  "pais": "us",
+  "provincia": "Arizona",
+  "precision": "ciudad"
+ },
+ "Henrietta, Nueva York, Estados Unidos": {
+  "lat": 43.0611781,
+  "lon": -77.6338983,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Plymouth, Michigan, Estados Unidos": {
+  "lat": 42.3712,
+  "lon": -83.4675021,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Atlanta, Georgia, Estados Unidos": {
+  "lat": 33.7544657,
+  "lon": -84.3898151,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Springfield, Missouri, Estados Unidos": {
+  "lat": 37.2081729,
+  "lon": -93.2922715,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "Columbia, Carolina del Sur, Estados Unidos": {
+  "lat": 34.000754,
+  "lon": -81.0352313,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Indianápolis, Indiana, Estados Unidos": {
+  "lat": 39.7683331,
+  "lon": -86.1583502,
+  "pais": "us",
+  "provincia": "Indiana",
+  "precision": "ciudad"
+ },
+ "Randleman, Carolina del Norte, Estados Unidos": {
+  "lat": 35.8179143,
+  "lon": -79.8030873,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Grand Prairie, Texas, Estados Unidos": {
+  "lat": 32.7459645,
+  "lon": -96.9977846,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Kenosha, Wisconsin, Estados Unidos": {
+  "lat": 42.5846773,
+  "lon": -87.8212263,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Waller, Texas, Estados Unidos": {
+  "lat": 29.9443902,
+  "lon": -95.9955885,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Cleveland, Ohio, Estados Unidos": {
+  "lat": 41.4996574,
+  "lon": -81.6936772,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Winder, Georgia, Estados Unidos": {
+  "lat": 33.9919085,
+  "lon": -83.7184368,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Richardson, Texas, Estados Unidos": {
+  "lat": 32.9481789,
+  "lon": -96.7297206,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "San José, California, Estados Unidos": {
+  "lat": 37.3361663,
+  "lon": -121.890591,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Norwood, Massachusetts, Estados Unidos": {
+  "lat": 42.194543,
+  "lon": -71.1994976,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "St. Louis": {
+  "lat": 38.6254063,
+  "lon": -90.190009,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "San Petersburgo, Florida, Estados Unidos": {},
+ "Denver, Colorado, Estados Unidos": {
+  "lat": 39.7392364,
+  "lon": -104.984862,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "El Paso, Texas, Estados Unidos": {
+  "lat": 31.7601001,
+  "lon": -106.4870476,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Durham, Carolina del Norte, Estados Unidos": {
+  "lat": 35.996653,
+  "lon": -78.9018053,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Alpharetta, Georgia, Estados Unidos": {
+  "lat": 34.0755962,
+  "lon": -84.2945964,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Little Rock, Arkansas, Estados Unidos": {
+  "lat": 34.7465071,
+  "lon": -92.2896267,
+  "pais": "us",
+  "provincia": "Arkansas",
+  "precision": "ciudad"
+ },
+ "Norcross, Georgia, Estados Unidos": {
+  "lat": 33.9412127,
+  "lon": -84.2135309,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "New Braunfels, Texas, Estados Unidos": {
+  "lat": 29.7028266,
+  "lon": -98.1257348,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Alameda, California, Estados Unidos": {
+  "lat": 37.6090291,
+  "lon": -121.899142,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Reno": {
+  "lat": -34.5957428,
+  "lon": -58.3829026,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Gainesville, Georgia, Estados Unidos": {
+  "lat": 34.2978794,
+  "lon": -83.8240663,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Mooresville, Carolina del Norte, Estados Unidos": {
+  "lat": 35.5848596,
+  "lon": -80.8100724,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Chicago": {
+  "lat": -34.7578656,
+  "lon": -58.3614091,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Seattle, Washington, Estados Unidos": {
+  "lat": 47.6038321,
+  "lon": -122.330062,
+  "pais": "us",
+  "provincia": "Washington",
+  "precision": "ciudad"
+ },
+ "Harrisburg, Pennsylvania, Estados Unidos": {
+  "lat": 40.2663107,
+  "lon": -76.8861122,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Painesville, Ohio, Estados Unidos": {
+  "lat": 41.7244885,
+  "lon": -81.245657,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Tremonton, Utah, Estados Unidos": {
+  "lat": 41.7120775,
+  "lon": -112.165779,
+  "pais": "us",
+  "provincia": "Utah",
+  "precision": "ciudad"
+ },
+ "Plymouth Meeting, Pennsylvania, Estados Unidos": {
+  "lat": 40.102332,
+  "lon": -75.2743467,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Bronx, Nueva York, Estados Unidos": {
+  "lat": 40.8466508,
+  "lon": -73.8785937,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Tupelo, Mississippi, Estados Unidos": {
+  "lat": 34.2576067,
+  "lon": -88.7033859,
+  "pais": "us",
+  "provincia": "Misisipi",
+  "precision": "ciudad"
+ },
+ "West Fargo, Dakota del Norte, Estados Unidos": {
+  "lat": 46.874967,
+  "lon": -96.900362,
+  "pais": "us",
+  "provincia": "Dakota del Norte",
+  "precision": "ciudad"
+ },
+ "Fountain Valley, California, Estados Unidos": {
+  "lat": 33.7038145,
+  "lon": -117.9627349,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Germantown, Maryland, Estados Unidos": {
+  "lat": 39.1712341,
+  "lon": -77.2655648,
+  "pais": "us",
+  "provincia": "Maryland",
+  "precision": "ciudad"
+ },
+ "Bradenton, Florida, Estados Unidos": {
+  "lat": 27.4989278,
+  "lon": -82.5748194,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Visalia, California, Estados Unidos": {
+  "lat": 36.3302284,
+  "lon": -119.292058,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Jericho, Nueva York, Estados Unidos": {
+  "lat": 40.78743,
+  "lon": -73.5434608,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Cleveland": {
+  "lat": -31.4835731,
+  "lon": -64.2331186,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Seguin, Texas, Estados Unidos": {
+  "lat": 29.5688411,
+  "lon": -97.9647269,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Elgin, Oregón, Estados Unidos": {
+  "lat": 45.5649887,
+  "lon": -117.9175706,
+  "pais": "us",
+  "provincia": "Oregón",
+  "precision": "ciudad"
+ },
+ "Somerset, Nueva Jersey, Estados Unidos": {
+  "lat": 40.5675084,
+  "lon": -74.6189556,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ },
+ "Duncan, Carolina del Sur, Estados Unidos": {
+  "lat": 34.9378962,
+  "lon": -82.1451096,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Miramar, Florida, Estados Unidos": {
+  "lat": 25.9873137,
+  "lon": -80.2322706,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Oklahoma City, Oklahoma, Estados Unidos": {
+  "lat": 35.4729886,
+  "lon": -97.5170536,
+  "pais": "us",
+  "provincia": "Oklahoma",
+  "precision": "ciudad"
+ },
+ "., Buenos Aires": {
+  "lat": -34.6095579,
+  "lon": -58.3887904,
+  "pais": "ar",
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "precision": "ciudad"
+ },
+ "White Bear Lake, Minnesota, Estados Unidos": {
+  "lat": 45.0838098,
+  "lon": -93.0069304,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Roseville, Minnesota, Estados Unidos": {
+  "lat": 45.0060767,
+  "lon": -93.1566107,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Norfolk, Virginia, Estados Unidos": {
+  "lat": 36.8493695,
+  "lon": -76.2899539,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Bowling Green, Kentucky, Estados Unidos": {
+  "lat": 36.9929203,
+  "lon": -86.4428677,
+  "pais": "us",
+  "provincia": "Kentucky",
+  "precision": "ciudad"
+ },
+ "Farmington Hills, Michigan, Estados Unidos": {
+  "lat": 42.4853125,
+  "lon": -83.3771553,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Fairfax, Virginia, Estados Unidos": {
+  "lat": 38.8462236,
+  "lon": -77.3063733,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Sterling, Virginia, Estados Unidos": {
+  "lat": 39.003685,
+  "lon": -77.4083096,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Everett, Washington, Estados Unidos": {
+  "lat": 47.9793437,
+  "lon": -122.2127011,
+  "pais": "us",
+  "provincia": "Washington",
+  "precision": "ciudad"
+ },
+ "Fort Bliss, Texas, Estados Unidos": {
+  "lat": 32.2463821,
+  "lon": -106.3745306,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Twinsburg, Ohio, Estados Unidos": {
+  "lat": 41.3125552,
+  "lon": -81.4401129,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Municipio de Bedminster, Nueva Jersey, Estados Unidos": {},
+ "Portland, Oregón, Estados Unidos": {
+  "lat": 45.5202471,
+  "lon": -122.674194,
+  "pais": "us",
+  "provincia": "Oregón",
+  "precision": "ciudad"
+ },
+ "Rolla, Missouri, Estados Unidos": {
+  "lat": 37.9509324,
+  "lon": -91.7708076,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "Garden Grove, California, Estados Unidos": {
+  "lat": 33.7746292,
+  "lon": -117.9463717,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Chantilly, Virginia, Estados Unidos": {
+  "lat": 38.885219,
+  "lon": -77.4486772,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "The Woodlands, Texas, Estados Unidos": {
+  "lat": 30.1734194,
+  "lon": -95.504686,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Ashburn, Virginia, Estados Unidos": {
+  "lat": 39.029784,
+  "lon": -77.4744148,
+  "pais": "us",
+  "provincia": "Virginia",
+  "precision": "ciudad"
+ },
+ "Dallas, Texas, Estados Unidos": {
+  "lat": 32.7762719,
+  "lon": -96.7968559,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Hemlock, Michigan, Estados Unidos": {
+  "lat": 43.4147379,
+  "lon": -84.229942,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Savannah, Georgia, Estados Unidos": {
+  "lat": 32.0790074,
+  "lon": -81.0921335,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Rockville, Maryland, Estados Unidos": {
+  "lat": 39.0817985,
+  "lon": -77.1516844,
+  "pais": "us",
+  "provincia": "Maryland",
+  "precision": "ciudad"
+ },
+ "Exton, Pennsylvania, Estados Unidos": {
+  "lat": 40.0299755,
+  "lon": -75.6290436,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Redwood City, California, Estados Unidos": {
+  "lat": 37.4863239,
+  "lon": -122.232523,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Fort Meade, Maryland, Estados Unidos": {
+  "lat": 39.1031979,
+  "lon": -76.7465173,
+  "pais": "us",
+  "provincia": "Maryland",
+  "precision": "ciudad"
+ },
+ "DeSoto, Texas, Estados Unidos": {
+  "lat": 32.5897831,
+  "lon": -96.8570183,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "Meridian, Idaho, Estados Unidos": {
+  "lat": 43.6086295,
+  "lon": -116.392326,
+  "pais": "us",
+  "provincia": "Idaho",
+  "precision": "ciudad"
+ },
+ "Búfalo, Nueva York, Estados Unidos": {
+  "lat": 42.8864163,
+  "lon": -78.8781493,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Hartford, Connecticut, Estados Unidos": {
+  "lat": 41.7661621,
+  "lon": -72.6732726,
+  "pais": "us",
+  "provincia": "Connecticut",
+  "precision": "ciudad"
+ },
+ "Mexico": {
+  "lat": 19.3207722,
+  "lon": -99.1514677,
+  "pais": "mx",
+  "provincia": "Ciudad de México",
+  "precision": "provincia"
+ },
+ "Chicago, Illinois, Estados Unidos": {
+  "lat": 41.8755616,
+  "lon": -87.6244212,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Chattanooga, Tennessee, Estados Unidos": {
+  "lat": 35.0457219,
+  "lon": -85.3094883,
+  "pais": "us",
+  "provincia": "Tennessee",
+  "precision": "ciudad"
+ },
+ "Diamond Bar, California, Estados Unidos": {
+  "lat": 34.0286226,
+  "lon": -117.8103367,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Fontana, California, Estados Unidos": {
+  "lat": 34.0922947,
+  "lon": -117.43433,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Kirkland, Washington, Estados Unidos": {
+  "lat": 47.6765382,
+  "lon": -122.2070775,
+  "pais": "us",
+  "provincia": "Washington",
+  "precision": "ciudad"
+ },
+ "Saltillo, Mississippi, Estados Unidos": {
+  "lat": 34.3765897,
+  "lon": -88.6844613,
+  "pais": "us",
+  "provincia": "Misisipi",
+  "precision": "ciudad"
+ },
+ "Augusta, Georgia, Estados Unidos": {
+  "lat": 33.4709714,
+  "lon": -81.9748429,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Toledo, Ohio, Estados Unidos": {
+  "lat": 41.6529143,
+  "lon": -83.5378173,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Albany, Nueva York, Estados Unidos": {
+  "lat": 42.6511674,
+  "lon": -73.754968,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Nueva York, Estados Unidos": {
+  "lat": 40.7127281,
+  "lon": -74.0060152,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Menlo Park, California, Estados Unidos": {
+  "lat": 37.4519671,
+  "lon": -122.177992,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Wallingford, Connecticut, Estados Unidos": {
+  "lat": 41.4564233,
+  "lon": -72.8239356,
+  "pais": "us",
+  "provincia": "Connecticut",
+  "precision": "ciudad"
+ },
+ "Pueblo, Colorado, Estados Unidos": {
+  "lat": 38.263995,
+  "lon": -104.6141867,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Pooler, Georgia, Estados Unidos": {
+  "lat": 32.1158983,
+  "lon": -81.2495131,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Aurora, Colorado, Estados Unidos": {
+  "lat": 39.7401441,
+  "lon": -104.8733376,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Buffalo Grove, Illinois, Estados Unidos": {
+  "lat": 42.1544205,
+  "lon": -87.9589621,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "San Francisco": {
+  "lat": -31.4249815,
+  "lon": -62.0840299,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Broadview Heights, Ohio, Estados Unidos": {
+  "lat": 41.3139426,
+  "lon": -81.6851271,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Estero, Florida, Estados Unidos": {
+  "lat": 26.4381474,
+  "lon": -81.8067537,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "Englewood, Colorado, Estados Unidos": {
+  "lat": 39.6482059,
+  "lon": -104.9879641,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Bay City, Michigan, Estados Unidos": {
+  "lat": 43.5962107,
+  "lon": -83.8881711,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Louisville, Kentucky, Estados Unidos": {
+  "lat": 38.2542376,
+  "lon": -85.759407,
+  "pais": "us",
+  "provincia": "Kentucky",
+  "precision": "ciudad"
+ },
+ "Columbus, Ohio": {
+  "lat": 39.9622601,
+  "lon": -83.0007065,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Fort Mill, Carolina del Sur, Estados Unidos": {
+  "lat": 35.0073697,
+  "lon": -80.9450759,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Cincinnati": {
+  "lat": -31.7292507,
+  "lon": -64.4271204,
+  "pais": "ar",
+  "provincia": "Córdoba",
+  "precision": "ciudad"
+ },
+ "Danvers, Massachusetts, Estados Unidos": {
+  "lat": 42.5664984,
+  "lon": -70.9362957,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Miami-Fort Lauderdale": {
+  "lat": 26.1007894,
+  "lon": -80.1341844,
+  "pais": "us",
+  "provincia": "Florida",
+  "precision": "ciudad"
+ },
+ "San Diego": {
+  "lat": -30.4124248,
+  "lon": -68.8751065,
+  "pais": "ar",
+  "provincia": "San Juan",
+  "precision": "ciudad"
+ },
+ "Long Beach, California, Estados Unidos": {
+  "lat": 33.7690164,
+  "lon": -118.191604,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Phoenix": {
+  "lat": -34.5219116,
+  "lon": -58.6799073,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Alvear, Santa Fe, Argentina": {
+  "lat": -33.057523,
+  "lon": -60.6196127,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Honolulú, Hawai, Estados Unidos": {
+  "lat": 21.304547,
+  "lon": -157.855676,
+  "pais": "us",
+  "provincia": "Hawái",
+  "precision": "ciudad"
+ },
+ "Fayetteville, Carolina del Norte, Estados Unidos": {
+  "lat": 35.0525759,
+  "lon": -78.878292,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Milwaukee, Wisconsin, Estados Unidos": {
+  "lat": 43.0386475,
+  "lon": -87.9090751,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Addison, Texas, Estados Unidos": {
+  "lat": 32.9601193,
+  "lon": -96.8300029,
+  "pais": "us",
+  "provincia": "Texas",
+  "precision": "ciudad"
+ },
+ "OLIVOS, Buenos Aires": {
+  "lat": -34.5110708,
+  "lon": -58.4901197,
+  "pais": "ar",
+  "provincia": "Buenos Aires",
+  "precision": "ciudad"
+ },
+ "Willingboro, Nueva Jersey, Estados Unidos": {
+  "lat": 40.0289423,
+  "lon": -74.8808221,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ },
+ "Birmingham, Alabama": {
+  "lat": 33.5206824,
+  "lon": -86.8024326,
+  "pais": "us",
+  "provincia": "Alabama",
+  "precision": "ciudad"
+ },
+ "Eagan, Minnesota, Estados Unidos": {
+  "lat": 44.818173,
+  "lon": -93.1659179,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Lancaster, Pennsylvania, Estados Unidos": {
+  "lat": 40.0379958,
+  "lon": -76.3056707,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Albuquerque, Nuevo México, Estados Unidos": {
+  "lat": 35.0841034,
+  "lon": -106.650985,
+  "pais": "us",
+  "provincia": "Nuevo México",
+  "precision": "ciudad"
+ },
+ "Chandler, Oklahoma, Estados Unidos": {
+  "lat": 35.7032002,
+  "lon": -96.880011,
+  "pais": "us",
+  "provincia": "Oklahoma",
+  "precision": "ciudad"
+ },
+ "Rogers, Arkansas, Estados Unidos": {
+  "lat": 36.334857,
+  "lon": -94.1193816,
+  "pais": "us",
+  "provincia": "Arkansas",
+  "precision": "ciudad"
+ },
+ "Lexington, Kentucky, Estados Unidos": {
+  "lat": 38.0464066,
+  "lon": -84.4970393,
+  "pais": "us",
+  "provincia": "Kentucky",
+  "precision": "ciudad"
+ },
+ "Signal Hill, California, Estados Unidos": {
+  "lat": 33.804826,
+  "lon": -118.168259,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Burlington, Massachusetts, Estados Unidos": {
+  "lat": 42.5048167,
+  "lon": -71.1956111,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Weehawken, Nueva Jersey, Estados Unidos": {
+  "lat": 40.7695457,
+  "lon": -74.0204177,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ },
+ "Utah, Estados Unidos": {
+  "lat": 39.4225192,
+  "lon": -111.714358,
+  "pais": "us",
+  "provincia": "Utah",
+  "precision": "provincia"
+ },
+ "Columbia, Missouri, Estados Unidos": {
+  "lat": 38.951883,
+  "lon": -92.3337366,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "Mendota Heights, Minnesota, Estados Unidos": {
+  "lat": 44.8835768,
+  "lon": -93.1382749,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Jersey City, Nueva Jersey, Estados Unidos": {
+  "lat": 40.7215682,
+  "lon": -74.047455,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ },
+ "Noblesville, Indiana, Estados Unidos": {
+  "lat": 40.0460881,
+  "lon": -86.0139854,
+  "pais": "us",
+  "provincia": "Indiana",
+  "precision": "ciudad"
+ },
+ "Bloomfield Hills, Michigan, Estados Unidos": {
+  "lat": 42.583645,
+  "lon": -83.2454883,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Schaumburg, Illinois, Estados Unidos": {
+  "lat": 42.0333608,
+  "lon": -88.083406,
+  "pais": "us",
+  "provincia": "Illinois",
+  "precision": "ciudad"
+ },
+ "Huntsville, Alabama, Estados Unidos": {
+  "lat": 34.729847,
+  "lon": -86.5859011,
+  "pais": "us",
+  "provincia": "Alabama",
+  "precision": "ciudad"
+ },
+ "San Lorenzo, Santa Fe, Argentina": {
+  "lat": -32.7454865,
+  "lon": -60.743091,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Wheat Ridge, Colorado, Estados Unidos": {
+  "lat": 39.766098,
+  "lon": -105.0772063,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Redmond, Washington, Estados Unidos": {
+  "lat": 47.6694141,
+  "lon": -122.1238767,
+  "pais": "us",
+  "provincia": "Washington",
+  "precision": "ciudad"
+ },
+ "Prior Lake, Minnesota, Estados Unidos": {
+  "lat": 44.7133271,
+  "lon": -93.4226873,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Hawthorne, California, Estados Unidos": {
+  "lat": 33.9128272,
+  "lon": -118.3426122,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Woodcliff Lake, Nueva Jersey, Estados Unidos": {
+  "lat": 41.0234304,
+  "lon": -74.0665297,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ },
+ "Canada, Carolina del Norte, Estados Unidos": {
+  "lat": 35.8648912,
+  "lon": -78.6689624,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Coronel Rodolfo S Domínguez, Santa Fe, Argentina": {
+  "lat": -33.1835265,
+  "lon": -60.7220645,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Tempe, Arizona, Estados Unidos": {
+  "lat": 33.3863214,
+  "lon": -111.9264368,
+  "pais": "us",
+  "provincia": "Arizona",
+  "precision": "ciudad"
+ },
+ "Menomonee Falls, Wisconsin, Estados Unidos": {
+  "lat": 43.1790768,
+  "lon": -88.1170784,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Santa Fe de la Vera Cruz": {
+  "lat": -31.6474914,
+  "lon": -60.6428557,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Richfield, Minnesota, Estados Unidos": {
+  "lat": 44.8766431,
+  "lon": -93.2877877,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Hopkins, Minnesota, Estados Unidos": {
+  "lat": 44.9243986,
+  "lon": -93.4114487,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Filadelfia, Pennsylvania, Estados Unidos": {
+  "lat": 39.9527237,
+  "lon": -75.1635262,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Ladson, Carolina del Sur, Estados Unidos": {
+  "lat": 32.9857275,
+  "lon": -80.1098123,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Portland, Maine, Estados Unidos": {
+  "lat": 43.6573605,
+  "lon": -70.2586618,
+  "pais": "us",
+  "provincia": "Maine",
+  "precision": "ciudad"
+ },
+ "Madison, Wisconsin, Estados Unidos": {
+  "lat": 43.07469,
+  "lon": -89.3841663,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Renton, Washington, Estados Unidos": {
+  "lat": 47.4799078,
+  "lon": -122.2034496,
+  "pais": "us",
+  "provincia": "Washington",
+  "precision": "ciudad"
+ },
+ "Morrisville, Carolina del Norte, Estados Unidos": {
+  "lat": 35.824341,
+  "lon": -78.8300321,
+  "pais": "us",
+  "provincia": "Carolina del Norte",
+  "precision": "ciudad"
+ },
+ "Arvada, Colorado, Estados Unidos": {
+  "lat": 39.8005505,
+  "lon": -105.0811573,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Brooklyn Center, Minnesota, Estados Unidos": {
+  "lat": 45.0748543,
+  "lon": -93.3296296,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Colorado Springs, Colorado, Estados Unidos": {
+  "lat": 38.8339578,
+  "lon": -104.825348,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Annapolis Junction, Maryland, Estados Unidos": {
+  "lat": 39.1189965,
+  "lon": -76.7963417,
+  "pais": "us",
+  "provincia": "Maryland",
+  "precision": "ciudad"
+ },
+ "Hauppauge, Nueva York, Estados Unidos": {
+  "lat": 40.8237354,
+  "lon": -73.2062289,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Bloomington, Minnesota, Estados Unidos": {
+  "lat": 44.8322405,
+  "lon": -93.3204872,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Warren, Michigan, Estados Unidos": {
+  "lat": 42.4932575,
+  "lon": -83.0062746,
+  "pais": "us",
+  "provincia": "Míchigan",
+  "precision": "ciudad"
+ },
+ "Municipio de Cranberry, Pennsylvania, Estados Unidos": {},
+ "Solon, Ohio, Estados Unidos": {
+  "lat": 41.3897764,
+  "lon": -81.4412259,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Social Circle, Georgia, Estados Unidos": {
+  "lat": 33.6563867,
+  "lon": -83.7186389,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Pleasant Grove, Utah, Estados Unidos": {
+  "lat": 40.3640349,
+  "lon": -111.7386884,
+  "pais": "us",
+  "provincia": "Utah",
+  "precision": "ciudad"
+ },
+ "Mason, Ohio, Estados Unidos": {
+  "lat": 39.3600586,
+  "lon": -84.309939,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Nueva Orleans, Luisiana, Estados Unidos": {
+  "lat": 29.9574657,
+  "lon": -90.0629493,
+  "pais": "us",
+  "provincia": "Luisiana",
+  "precision": "ciudad"
+ },
+ "Villa Gdor. Gálvez, Santa Fe": {},
+ "Jackson, Mississippi, Estados Unidos": {
+  "lat": 32.2998686,
+  "lon": -90.1830408,
+  "pais": "us",
+  "provincia": "Misisipi",
+  "precision": "ciudad"
+ },
+ "Allen, Kansas, Estados Unidos": {
+  "lat": 37.8882168,
+  "lon": -95.3170208,
+  "pais": "us",
+  "provincia": "Kansas",
+  "precision": "ciudad"
+ },
+ "Cambridge, Massachusetts, Estados Unidos": {
+  "lat": 42.3656347,
+  "lon": -71.1040018,
+  "pais": "us",
+  "provincia": "Massachusetts",
+  "precision": "ciudad"
+ },
+ "Longmont, Colorado, Estados Unidos": {
+  "lat": 40.1672117,
+  "lon": -105.101928,
+  "pais": "us",
+  "provincia": "Colorado",
+  "precision": "ciudad"
+ },
+ "Lincoln, Nebraska, Estados Unidos": {
+  "lat": 40.8088861,
+  "lon": -96.7077751,
+  "pais": "us",
+  "provincia": "Nebraska",
+  "precision": "ciudad"
+ },
+ "Madisonville, Kentucky, Estados Unidos": {
+  "lat": 37.3280037,
+  "lon": -87.4986989,
+  "pais": "us",
+  "provincia": "Kentucky",
+  "precision": "ciudad"
+ },
+ "Raymond, Ohio, Estados Unidos": {
+  "lat": 40.3347799,
+  "lon": -83.465758,
+  "pais": "us",
+  "provincia": "Ohio",
+  "precision": "ciudad"
+ },
+ "Rochester, Nueva York, Estados Unidos": {
+  "lat": 43.157285,
+  "lon": -77.615214,
+  "pais": "us",
+  "provincia": "Nueva York",
+  "precision": "ciudad"
+ },
+ "Greenville, Carolina del Sur, Estados Unidos": {
+  "lat": 34.851354,
+  "lon": -82.3984882,
+  "pais": "us",
+  "provincia": "Carolina del Sur",
+  "precision": "ciudad"
+ },
+ "Camp Pendleton North, California, Estados Unidos": {
+  "lat": 33.2024203,
+  "lon": -117.3829914,
+  "pais": "us",
+  "provincia": "California",
+  "precision": "ciudad"
+ },
+ "Sandy Springs, Georgia, Estados Unidos": {
+  "lat": 33.9242688,
+  "lon": -84.3785379,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Oklahoma City": {
+  "lat": 35.4729886,
+  "lon": -97.5170536,
+  "pais": "us",
+  "provincia": "Oklahoma",
+  "precision": "ciudad"
+ },
+ "South Burlington, Vermont, Estados Unidos": {
+  "lat": 44.4642957,
+  "lon": -73.176273,
+  "pais": "us",
+  "provincia": "Vermont",
+  "precision": "ciudad"
+ },
+ "Bentonville, Arkansas, Estados Unidos": {
+  "lat": 36.3728608,
+  "lon": -94.208787,
+  "pais": "us",
+  "provincia": "Arkansas",
+  "precision": "ciudad"
+ },
+ "Hanover, Maryland, Estados Unidos": {
+  "lat": 39.1928853,
+  "lon": -76.7241371,
+  "pais": "us",
+  "provincia": "Maryland",
+  "precision": "ciudad"
+ },
+ "Green Bay, Wisconsin, Estados Unidos": {
+  "lat": 44.5126379,
+  "lon": -88.0125794,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Hawai, Estados Unidos": {
+  "lat": 19.5938015,
+  "lon": -155.4283701,
+  "pais": "us",
+  "provincia": "Hawái",
+  "precision": "provincia"
+ },
+ "Minnetonka, Minnesota, Estados Unidos": {
+  "lat": 44.9405086,
+  "lon": -93.4638936,
+  "pais": "us",
+  "provincia": "Minnesota",
+  "precision": "ciudad"
+ },
+ "Stamford, Connecticut, Estados Unidos": {
+  "lat": 41.0534881,
+  "lon": -73.5386763,
+  "pais": "us",
+  "provincia": "Connecticut",
+  "precision": "ciudad"
+ },
+ "Columbus, Georgia, Estados Unidos": {
+  "lat": 32.4610708,
+  "lon": -84.9880449,
+  "pais": "us",
+  "provincia": "Georgia",
+  "precision": "ciudad"
+ },
+ "Municipio de Plainsboro, Nueva Jersey, Estados Unidos": {},
+ "Maryland Heights, Missouri, Estados Unidos": {
+  "lat": 38.7150511,
+  "lon": -90.435999,
+  "pais": "us",
+  "provincia": "Misuri",
+  "precision": "ciudad"
+ },
+ "West Allis, Wisconsin, Estados Unidos": {
+  "lat": 43.0166806,
+  "lon": -88.0070315,
+  "pais": "us",
+  "provincia": "Wisconsin",
+  "precision": "ciudad"
+ },
+ "Libertador General San Martín, Jujuy": {
+  "lat": -23.8093358,
+  "lon": -64.7921741,
+  "pais": "ar",
+  "provincia": "Jujuy",
+  "precision": "ciudad"
+ },
+ "Pueblo General San Martín, Santa Fe": {
+  "lat": -32.2505876,
+  "lon": -60.9935591,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Bedminster, Nueva Jersey, Estados Unidos": {
+  "lat": 40.6811135,
+  "lon": -74.6442951,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ },
+ "Cranberry, Pennsylvania, Estados Unidos": {
+  "lat": 40.7099343,
+  "lon": -80.1060506,
+  "pais": "us",
+  "provincia": "Pensilvania",
+  "precision": "ciudad"
+ },
+ "Villa Gobernador Gálvez, Santa Fe": {
+  "lat": -33.0250796,
+  "lon": -60.633744,
+  "pais": "ar",
+  "provincia": "Santa Fe",
+  "precision": "ciudad"
+ },
+ "Plainsboro, Nueva Jersey, Estados Unidos": {
+  "lat": 40.3334409,
+  "lon": -74.6004341,
+  "pais": "us",
+  "provincia": "Nueva Jersey",
+  "precision": "ciudad"
+ }
+}
