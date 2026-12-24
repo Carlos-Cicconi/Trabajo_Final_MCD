@@ -8,3 +8,9 @@ for n in T3_Limpieza_y_EDA T4_Preprocesamiento_TF-IDF T5_Embeddings_SBERT \
     jupyter nbconvert --to notebook --execute --inplace \
         --ExecutePreprocessor.timeout=-1 "notebooks/$n.ipynb"
 done
+
+# Paso propio de la rama operativa: ubicación y distancia de cada oferta
+if [ -f src/matching/geolocalizar.py ]; then
+    echo "=== geolocalizar"
+    python src/matching/geolocalizar.py
+fi

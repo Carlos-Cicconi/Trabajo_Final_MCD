@@ -344,6 +344,16 @@ def pagina_recomendaciones(df: pd.DataFrame, emb_of, emb_cv,
         st.warning("No se pudo procesar el CV. Verificá que sea un PDF válido.")
         return
 
+    # Geolocalización (src/matching/geolocalizar.py); opcional
+    geo_path = _RANKINGS / "ranking_geolocalizado.csv"
+    hay_geo = geo_path.exists() and "id_consolidado" in df.columns
+    if hay_geo:
+        geo = pd.read_csv(geo_path, usecols=["id_consolidado", "ubicacion", "modalidad_inferida",
+                                             "distancia_km", "latitud", "longitud", "apta"])
+        df = df.drop(columns=["ubicacion", "modalidad"], errors="ignore") \
+               .merge(geo, on="id_consolidado", how="left") \
+               .rename(columns={"modalidad_inferida": "modalidad"})
+
     # Filtros de columna
     col_f1, col_f2, col_f3 = st.columns(3)
     with col_f1:
@@ -364,6 +374,10 @@ def pagina_recomendaciones(df: pd.DataFrame, emb_of, emb_cv,
     if kw_sel != "Todos"  and "keyword"  in df.columns: mask &= df["keyword"]  == kw_sel
     if f_sel  != "Todas"  and "fuente"   in df.columns: mask &= df["fuente"]   == f_sel
     if m_sel  != "Todas"  and "modalidad" in df.columns: mask &= df["modalidad"] == m_sel
+    if hay_geo:
+        aptas = st.multiselect("Apta por modalidad y distancia a Rosario",
+                               ["Sí", "A confirmar", "No"], default=["Sí", "A confirmar"])
+        if aptas: mask &= df["apta"].isin(aptas)
 
     df_fil = df[mask].sort_values(col_score, ascending=False).head(top_n).copy()
     df_fil["rank"] = range(1, len(df_fil) + 1)
@@ -399,6 +413,11 @@ def pagina_recomendaciones(df: pd.DataFrame, emb_of, emb_cv,
         pct   = min(int(score * 100), 100)
         color = "#00b894" if score >= 0.6 else "#fdcb6e" if score >= 0.35 else "#b2bec3"
 
+        lugar = ""
+        if hay_geo:
+            dist = f" · a {row['distancia_km']:.0f} km" if pd.notna(row["distancia_km"]) else ""
+            lugar = f"**Ubicación:** {row['ubicacion']}{dist} · **Apta:** {row['apta']}  \n"
+
         with st.expander(
             f"**#{int(row['rank'])}**  {titulo[:70]}  —  "
             f"Score: **{score:.4f}**", expanded=False
@@ -409,6 +428,7 @@ def pagina_recomendaciones(df: pd.DataFrame, emb_of, emb_cv,
                     f"**Empresa:** {empresa}  \n"
                     f"**Keyword:** {kw}  \n"
                     f"**Modalidad:** {modal}  \n"
+                    f"{lugar}"
                     f"**Fuente:** {fuente}",
                     unsafe_allow_html=True
                 )
@@ -442,7 +462,8 @@ def pagina_recomendaciones(df: pd.DataFrame, emb_of, emb_cv,
     # Tabla descargable
     st.divider()
     st.subheader("📥 Exportar resultados")
-    cols_exp = ["rank","titulo","empresa","keyword","fuente","modalidad",col_score,"url"]
+    cols_exp = ["rank","titulo","empresa","keyword","fuente","modalidad",
+                "ubicacion","distancia_km","latitud","longitud","apta",col_score,"url"]
     cols_exp = [c for c in cols_exp if c in df_fil.columns]
     csv_bytes = df_fil[cols_exp].to_csv(index=False).encode("utf-8")
     st.download_button("⬇️ Descargar Top-N en CSV",
