@@ -314,14 +314,13 @@ class ComputrabajoScraper:
         soup = BeautifulSoup(response.text, "lxml")
 
         # --- Descripción completa ---
-        # Computrabajo envuelve la descripción en un div con id o clase específica
-        desc = (
-            soup.find("div", id="description_offer")
-            or soup.find("div", class_=lambda c: c and "description" in (c or "").lower())
-            or soup.find("section", class_=lambda c: c and "description" in (c or "").lower())
-        )
+        # La descripción es el párrafo "mbB" del bloque <div div-link="oferta">
+        bloque = soup.find("div", attrs={"div-link": "oferta"})
+        desc = bloque.find("p", class_="mbB") if bloque else None
         if desc:
             oferta.descripcion = desc.get_text(separator=" ", strip=True)
+        else:
+            logger.warning(f"Sin descripción (¿cambió el HTML?): {oferta.url}")
 
         # --- Metadatos de la oferta (lista de características) ---
         # Computrabajo muestra una lista de tags/chips con los atributos del puesto
