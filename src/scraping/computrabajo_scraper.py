@@ -113,7 +113,7 @@ class ComputrabajoScraper:
 
     def __init__(self):
         self.session  = requests.Session()
-        self.ua       = UserAgent()
+        self.ua       = UserAgent(platforms="desktop")  # con UA móvil la página no trae la descripción
         self.seen_ids = set()
         self._setup_db()
         logger.info("ComputrabajoScraper inicializado correctamente")

@@ -42,6 +42,7 @@ import re
 import random
 from datetime import datetime
 from bs4 import BeautifulSoup
+from _descripcion_detalle import descripcion_detalle
 from dataclasses import dataclass, asdict, field
 from typing import Optional
 from pathlib import Path
@@ -354,6 +355,10 @@ class BumeranScraper:
                 desc = limpiar_texto(p.get_text(strip=True))
                 if len(desc) > len(oferta.descripcion):
                     oferta.descripcion = desc
+
+        desc = limpiar_texto(descripcion_detalle(soup))
+        if len(desc) > len(oferta.descripcion):
+            oferta.descripcion = desc
 
         # Metadatos adicionales desde la página de detalle
         # Bumeran muestra nivel, tipo de empleo en secciones con íconos
