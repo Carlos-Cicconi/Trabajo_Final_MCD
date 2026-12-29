@@ -31,6 +31,7 @@ import re
 import random
 from datetime import datetime
 from bs4 import BeautifulSoup
+from _descripcion_detalle import descripcion_detalle
 from dataclasses import dataclass, asdict, field
 from typing import Optional
 from pathlib import Path
@@ -329,6 +330,10 @@ class ZonaJobsScraper:
                 desc = limpiar_texto(p.get_text(strip=True))
                 if len(desc) > len(oferta.descripcion):
                     oferta.descripcion = desc
+
+        desc = limpiar_texto(descripcion_detalle(soup))
+        if len(desc) > len(oferta.descripcion):
+            oferta.descripcion = desc
 
         data_col = soup.find(id=f"data-col-job-posting-{oferta.job_id}")
         if data_col:
