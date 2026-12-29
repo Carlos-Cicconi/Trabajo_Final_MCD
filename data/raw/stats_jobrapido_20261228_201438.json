@@ -1,0 +1,51 @@
+{
+  "fuente": "jobrapido",
+  "fecha": "2026-12-28T20:14:38.559385",
+  "total": 772,
+  "detalle": [
+    {
+      "keyword": "Data Scientist",
+      "ofertas": 60
+    },
+    {
+      "keyword": "BI / Analytics",
+      "ofertas": 95
+    },
+    {
+      "keyword": "Python Developer",
+      "ofertas": 74
+    },
+    {
+      "keyword": "Control de Gestión",
+      "ofertas": 99
+    },
+    {
+      "keyword": "Gerente de Operaciones",
+      "ofertas": 74
+    },
+    {
+      "keyword": "Compras / Procurement",
+      "ofertas": 57
+    },
+    {
+      "keyword": "Ingeniero Industrial",
+      "ofertas": 74
+    },
+    {
+      "keyword": "Finanzas / CAPEX",
+      "ofertas": 42
+    },
+    {
+      "keyword": "Excel / VBA",
+      "ofertas": 71
+    },
+    {
+      "keyword": "Supply Chain",
+      "ofertas": 77
+    },
+    {
+      "keyword": "Continuous Improvement",
+      "ofertas": 49
+    }
+  ]
+}

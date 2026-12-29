@@ -1,0 +1,51 @@
+{
+  "fuente": "computrabajo",
+  "fecha": "2026-12-28T21:40:34.584664",
+  "total_ofertas": 762,
+  "detalle_por_keyword": [
+    {
+      "keyword": "Data Scientist",
+      "ofertas": 2
+    },
+    {
+      "keyword": "BI / Analytics",
+      "ofertas": 31
+    },
+    {
+      "keyword": "Python Developer",
+      "ofertas": 97
+    },
+    {
+      "keyword": "Control de Gestión",
+      "ofertas": 100
+    },
+    {
+      "keyword": "Gerente de Operaciones",
+      "ofertas": 100
+    },
+    {
+      "keyword": "Compras / Procurement",
+      "ofertas": 100
+    },
+    {
+      "keyword": "Ingeniero Industrial",
+      "ofertas": 98
+    },
+    {
+      "keyword": "Finanzas / CAPEX",
+      "ofertas": 99
+    },
+    {
+      "keyword": "Excel / VBA",
+      "ofertas": 99
+    },
+    {
+      "keyword": "Supply Chain",
+      "ofertas": 32
+    },
+    {
+      "keyword": "Continuous Improvement",
+      "ofertas": 4
+    }
+  ]
+}

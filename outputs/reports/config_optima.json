@@ -1,9 +1,9 @@
 {
-  "fecha_tuning": "2026-10-14T16:17:05.228928",
+  "fecha_tuning": "2026-12-29T00:16:38.133233",
   "tuning_A": {
     "descripcion": "Ponderación híbrida óptima",
-    "w_embed": 0.9,
-    "w_tfidf": 0.1,
+    "w_embed": 0.85,
+    "w_tfidf": 0.15,
     "metrica_opt": "nDCG@10"
   },
   "tuning_B": {

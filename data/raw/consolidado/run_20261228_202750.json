@@ -1,0 +1,166 @@
+{
+  "fecha_ejecucion": "2026-12-28T20:24:52.088542",
+  "max_dias": 90,
+  "verificacion_links": true,
+  "limite_temporal": "2026-09-29",
+  "duracion_segundos": 36968,
+  "total_acumulado_db": 1743,
+  "nuevas_incorporadas": 1743,
+  "descartadas_fecha": 64,
+  "descartadas_dup": 0,
+  "descartadas_link": 772,
+  "scrapers_ejecutados": [
+    {
+      "fuente": "linkedin",
+      "exito": true,
+      "ofertas": 646,
+      "error": null,
+      "duracion_s": 17960,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "computrabajo",
+      "exito": true,
+      "ofertas": 100,
+      "error": null,
+      "duracion_s": 590,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "getonboard",
+      "exito": true,
+      "ofertas": 31,
+      "error": null,
+      "duracion_s": 211,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "bumeran",
+      "exito": true,
+      "ofertas": 189,
+      "error": null,
+      "duracion_s": 4318,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "zonajobs",
+      "exito": true,
+      "ofertas": 189,
+      "error": null,
+      "duracion_s": 4347,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "kitempleo",
+      "exito": true,
+      "ofertas": 550,
+      "error": null,
+      "duracion_s": 3689,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "jobrapido",
+      "exito": true,
+      "ofertas": 772,
+      "error": null,
+      "duracion_s": 5059,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "freelancer_ar",
+      "exito": true,
+      "ofertas": 0,
+      "error": null,
+      "duracion_s": 115,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "randstad",
+      "exito": true,
+      "ofertas": 99,
+      "error": null,
+      "duracion_s": 460,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "adecco",
+      "exito": true,
+      "ofertas": 3,
+      "error": null,
+      "duracion_s": 37,
+      "queries_origen": "cv"
+    }
+  ],
+  "consolidacion_fuentes": {
+    "linkedin": {
+      "leidas": 646,
+      "descartadas_fecha": 54,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 592
+    },
+    "computrabajo": {
+      "leidas": 100,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 100
+    },
+    "getonboard": {
+      "leidas": 31,
+      "descartadas_fecha": 7,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 24
+    },
+    "bumeran": {
+      "leidas": 189,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 189
+    },
+    "zonajobs": {
+      "leidas": 189,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 189
+    },
+    "kitempleo": {
+      "leidas": 550,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 550
+    },
+    "jobrapido": {
+      "leidas": 772,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 772,
+      "nuevas": 0
+    },
+    "freelancer_ar": {
+      "leidas": 0,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 0
+    },
+    "randstad": {
+      "leidas": 99,
+      "descartadas_fecha": 3,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 96
+    },
+    "adecco": {
+      "leidas": 3,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 3
+    }
+  }
+}

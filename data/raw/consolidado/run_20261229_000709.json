@@ -1,0 +1,110 @@
+{
+  "fecha_ejecucion": "2026-12-29T00:03:16.232217",
+  "max_dias": 90,
+  "verificacion_links": true,
+  "limite_temporal": "2026-09-30",
+  "duracion_segundos": 12972,
+  "total_acumulado_db": 2399,
+  "nuevas_incorporadas": 1134,
+  "descartadas_fecha": 64,
+  "descartadas_dup": 1265,
+  "descartadas_link": 772,
+  "scrapers_ejecutados": [
+    {
+      "fuente": "computrabajo",
+      "exito": true,
+      "ofertas": 762,
+      "error": null,
+      "duracion_s": 4177,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "bumeran",
+      "exito": true,
+      "ofertas": 186,
+      "error": null,
+      "duracion_s": 4273,
+      "queries_origen": "cv"
+    },
+    {
+      "fuente": "zonajobs",
+      "exito": true,
+      "ofertas": 186,
+      "error": null,
+      "duracion_s": 4288,
+      "queries_origen": "cv"
+    }
+  ],
+  "consolidacion_fuentes": {
+    "linkedin": {
+      "leidas": 646,
+      "descartadas_fecha": 54,
+      "descartadas_dup": 592,
+      "descartadas_link": 0,
+      "nuevas": 0
+    },
+    "computrabajo": {
+      "leidas": 762,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 762
+    },
+    "getonboard": {
+      "leidas": 31,
+      "descartadas_fecha": 7,
+      "descartadas_dup": 24,
+      "descartadas_link": 0,
+      "nuevas": 0
+    },
+    "bumeran": {
+      "leidas": 186,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 186
+    },
+    "zonajobs": {
+      "leidas": 186,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 186
+    },
+    "kitempleo": {
+      "leidas": 550,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 550,
+      "descartadas_link": 0,
+      "nuevas": 0
+    },
+    "jobrapido": {
+      "leidas": 772,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 772,
+      "nuevas": 0
+    },
+    "freelancer_ar": {
+      "leidas": 0,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 0,
+      "descartadas_link": 0,
+      "nuevas": 0
+    },
+    "randstad": {
+      "leidas": 99,
+      "descartadas_fecha": 3,
+      "descartadas_dup": 96,
+      "descartadas_link": 0,
+      "nuevas": 0
+    },
+    "adecco": {
+      "leidas": 3,
+      "descartadas_fecha": 0,
+      "descartadas_dup": 3,
+      "descartadas_link": 0,
+      "nuevas": 0
+    }
+  }
+}
